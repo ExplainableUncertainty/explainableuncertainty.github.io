@@ -1,88 +1,17 @@
 [
   {
-    "id": "43",
+    "id": "42",
     "year": 2017,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "classification"
-      ],
-      "audience": [
-        "ML Researchers",
-        "Labelers"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "predictive"
-      ],
-      "uq_method": [
-        "Softmax-based Methods"
-      ],
-      "uncertainty_estimate": [
-        "Probability-based measures"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_agnostic"
-      ],
-      "locality": [
-        "local"
-      ],
-      "explanation_output_type": [
-        "uncertainty attribution"
-      ],
-      "attribution_detail": [
-        "Perturbation"
-      ]
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "Yes"
-      ],
-      "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
-      ],
-      "co12": [
-        "Context"
-      ],
-      "benchmarked": [
-        "No"
-      ]
-    },
-    "title": "Interpretable Active Learning",
-    "authors": [
-      "Richard Phillips",
-      "Kyu Hyun Chang",
-      "Sorelle A. Friedler"
-    ],
-    "doi": "",
-    "url": "https://proceedings.mlr.press/v81/phillips18a.html",
-    "venue": "Proceedings of the 1st Conference on Fairness, Accountability and Transparency",
-    "abstract": "Active learning has long been a topic of study in machine learning. However, as increasingly complex and opaque models have become standard practice, the process of active learning, too, has become more opaque. There has been little investigation into interpreting what specific trends and patterns an active learning strategy may be exploring. This work expands on the Local Interpretable Model-agnostic Explanations framework (LIME) to provide explanations for active learning recommendations. We demonstrate how LIME can be used to generate locally faithful explanations for an active learning strategy, and how these explanations can be used to understand how different models and datasets explore a problem space over time. These explanations can also be used to generate batches based on common sources of uncertainty. These regions of common uncertainty can be useful for understanding a model’s current weaknesses. In order to quantify the per-subgroup differences in how an active learning strategy queries spatial regions, we introduce a notion of uncertainty bias (based on disparate impact) to measure the discrepancy in the confidence for a model’s predictions between one subgroup and another. Using the uncertainty bias measure, we show that our query explanations accurately reflect the subgroup focus of the active learning queries, allowing for an interpretable explanation of what is being learned as points with similar sources of uncertainty have their uncertainty bias resolved. We demonstrate that this technique can be applied to track uncertainty bias over user-defined clusters or automatically generated clusters based on the source of uncertainty. We also measure how the choice of initial labeled examples effects groups over time."
-  },
-  {
-    "id": "42",
-    "year": 2018,
-    "general": {
-      "research_type": [
-        "method_oriented"
-      ],
-      "application_domain": [],
-      "data_modality": [
-        "tabular"
-      ],
-      "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -93,9 +22,7 @@
         "aleatoric",
         "epistemic"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -103,7 +30,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "global"
@@ -123,6 +50,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Sensitivity analysis for predictive uncertainty in Bayesian neural networks",
@@ -138,18 +68,89 @@
     "abstract": ""
   },
   {
+    "id": "43",
+    "year": 2018,
+    "general": {
+      "research_type": [
+        "method-oriented"
+      ],
+      "application_domain": [],
+      "data_modality": [
+        "Tabular"
+      ],
+      "ml_task": [
+        "Classification"
+      ],
+      "audience": [
+        "ML researchers",
+        "Labelers"
+      ]
+    },
+    "xuq_method": {
+      "uncertainty_type": [
+        "predictive"
+      ],
+      "uq_method": [],
+      "uncertainty_estimate": [
+        "Probability-based measures"
+      ],
+      "integration_type": [
+        "Post-hoc"
+      ],
+      "portability": [
+        "model-agnostic"
+      ],
+      "locality": [
+        "local"
+      ],
+      "explanation_output_type": [
+        "uncertainty attribution"
+      ],
+      "attribution_detail": [
+        "Perturbation"
+      ]
+    },
+    "xuq_evaluation": {
+      "evaluated": [
+        "Yes"
+      ],
+      "evaluation_type": [
+        "Objective evaluation"
+      ],
+      "co12": [
+        "Context"
+      ],
+      "benchmarked": [
+        "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
+      ]
+    },
+    "title": "Interpretable Active Learning",
+    "authors": [
+      "Richard Phillips",
+      "Kyu Hyun Chang",
+      "Sorelle A. Friedler"
+    ],
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v81/phillips18a.html",
+    "venue": "Proceedings of the 1st Conference on Fairness, Accountability and Transparency",
+    "abstract": "Active learning has long been a topic of study in machine learning. However, as increasingly complex and opaque models have become standard practice, the process of active learning, too, has become more opaque. There has been little investigation into interpreting what specific trends and patterns an active learning strategy may be exploring. This work expands on the Local Interpretable Model-agnostic Explanations framework (LIME) to provide explanations for active learning recommendations. We demonstrate how LIME can be used to generate locally faithful explanations for an active learning strategy, and how these explanations can be used to understand how different models and datasets explore a problem space over time. These explanations can also be used to generate batches based on common sources of uncertainty. These regions of common uncertainty can be useful for understanding a model’s current weaknesses. In order to quantify the per-subgroup differences in how an active learning strategy queries spatial regions, we introduce a notion of uncertainty bias (based on disparate impact) to measure the discrepancy in the confidence for a model’s predictions between one subgroup and another. Using the uncertainty bias measure, we show that our query explanations accurately reflect the subgroup focus of the active learning queries, allowing for an interpretable explanation of what is being learned as points with similar sources of uncertainty have their uncertainty bias resolved. We demonstrate that this technique can be applied to track uncertainty bias over user-defined clusters or automatically generated clusters based on the source of uncertainty. We also measure how the choice of initial labeled examples effects groups over time."
+  },
+  {
     "id": "19",
     "year": 2021,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -160,8 +161,7 @@
         "aleatoric"
       ],
       "uq_method": [
-        "Softmax-based Methods",
-        "Other"
+        "Unspecified"
       ],
       "uncertainty_estimate": [
         "Distance-based measures"
@@ -170,7 +170,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -187,13 +187,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Uncertainty interpretation of the machine learning survival model predictions",
@@ -215,16 +218,16 @@
     "year": 2021,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular"
+        "Image",
+        "Tabular"
       ],
       "ml_task": [
-        "classification",
-        "regression"
+        "Classification",
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -235,9 +238,7 @@
         "aleatoric",
         "epistemic"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation",
         "Entropy"
@@ -246,7 +247,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -264,8 +265,8 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Human-grounded"
+        "Objective evaluation",
+        "Human-centred"
       ],
       "co12": [
         "Correctness",
@@ -273,6 +274,9 @@
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Getting a CLUE: A  Method for Explaining Uncertainty Estimates",
@@ -293,16 +297,16 @@
     "year": 2021,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Autonomous Driving"
       ],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -310,10 +314,10 @@
     },
     "xuq_method": {
       "uncertainty_type": [
-        "Not specified"
+        "Unspecified"
       ],
       "uq_method": [
-        "Other"
+        "Supervised uncertainty prediction"
       ],
       "uncertainty_estimate": [
         "Probability-based measures"
@@ -322,7 +326,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_agnostic"
+        "model-specific"
       ],
       "locality": [
         "global"
@@ -340,6 +344,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Could We Relieve AI/ML Models of the Responsibility of Providing Dependable Uncertainty Estimates? A Study on Outside-Model Uncertainty Estimates",
@@ -357,16 +364,16 @@
     "year": 2021,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
-        "Medical"
+        "Medicine"
       ],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -378,9 +385,7 @@
         "epistemic",
         "predictive"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -388,7 +393,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -404,12 +409,13 @@
       "evaluated": [
         "Yes"
       ],
-      "evaluation_type": [
-        "Anecdotal evidence"
-      ],
+      "evaluation_type": [],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Interpreting uncertainty in model predictions for COVID-19 diagnosis",
@@ -423,87 +429,19 @@
     "abstract": ""
   },
   {
-    "id": "53",
-    "year": 2021,
-    "general": {
-      "research_type": [
-        "method_oriented"
-      ],
-      "application_domain": [],
-      "data_modality": [
-        "image"
-      ],
-      "ml_task": [
-        "classification"
-      ],
-      "audience": [
-        "Not specified"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "predictive"
-      ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
-      "uncertainty_estimate": [
-        "Entropy"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_specific"
-      ],
-      "locality": [
-        "both"
-      ],
-      "explanation_output_type": [
-        "Counterfactual"
-      ],
-      "attribution_detail": []
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "Yes"
-      ],
-      "evaluation_type": [
-        "Functionally-grounded"
-      ],
-      "co12": [
-        "Correctness",
-        "Context"
-      ],
-      "benchmarked": [
-        "Yes"
-      ]
-    },
-    "title": "Diverse, global and amortised counterfactual explanations for uncertainty estimates",
-    "authors": [
-      "Dan Ley",
-      "Umang Bhatt",
-      "Adrian Weller"
-    ],
-    "doi": "",
-    "url": "",
-    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
-    "abstract": ""
-  },
-  {
     "id": "12",
     "year": 2022,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular"
+        "Image",
+        "Tabular"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -514,17 +452,17 @@
         "epistemic"
       ],
       "uq_method": [
-        "Ensemble / Stochastic Methods"
+        "Supervised uncertainty prediction"
       ],
       "uncertainty_estimate": [
-        "Other"
+        "Unspecified"
       ],
       "integration_type": [
         "Post-hoc"
       ],
       "portability": [
-        "model_specific",
-        "model_agnostic"
+        "model-specific",
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -542,13 +480,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Using Explainable AI to Measure Feature Contribution to Uncertainty",
@@ -566,14 +507,14 @@
     "year": 2022,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -585,9 +526,7 @@
         "epistemic",
         "predictive"
       ],
-      "uq_method": [
-        "Softmax-based Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -595,7 +534,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -612,14 +551,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Attribution of predictive uncertainties in classification models",
@@ -636,96 +577,92 @@
     "abstract": "Predictive uncertainties in classification tasks are often a consequence of model inadequacy or insufficient training data. In popular applications, such as image processing, we are often required to scrutinise these uncertainties by meaningfully attributing them to input features. This helps to improve interpretability assessments. However, there exist few effective frameworks for this purpose. Vanilla forms of popular methods for the provision of saliency masks, such as SHAP or integrated gradients, adapt poorly to target measures of uncertainty. Thus, state-of-the-art tools instead proceed by creating counterfactual or adversarial feature vectors, and assign attributions by direct comparison to original images. In this paper, we present a novel framework that combines path integrals, counterfactual explanations and generative models, in order to procure attributions that contain few observable artefacts or noise. We evidence that this outperforms existing alternatives through quantitative evaluations with popular benchmarking methods and data sets of varying complexity."
   },
   {
-    "id": "37",
+    "id": "53",
     "year": 2022,
     "general": {
       "research_type": [
-        "application_oriented"
+        "method-oriented"
       ],
-      "application_domain": [
-        "Remote Sensing"
-      ],
+      "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Image"
       ],
       "ml_task": [
-        "regression"
+        "Classification"
       ],
       "audience": [
-        "Domain Experts"
+        "Not specified"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
-        "other"
+        "predictive"
       ],
-      "uq_method": [
-        "Other"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
-        "Other"
+        "Entropy"
       ],
       "integration_type": [
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-specific"
       ],
       "locality": [
         "both"
       ],
       "explanation_output_type": [
-        "uncertainty attribution"
+        "Counterfactual"
       ],
-      "attribution_detail": [
-        "SHAP"
-      ]
+      "attribution_detail": []
     },
     "xuq_evaluation": {
       "evaluated": [
-        "No"
+        "Yes"
       ],
-      "evaluation_type": [],
-      "co12": [],
+      "evaluation_type": [
+        "Objective evaluation"
+      ],
+      "co12": [
+        "Correctness",
+        "Context"
+      ],
       "benchmarked": [
-        "No"
+        "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
-    "title": "Characterising retrieval uncertainty of chlorophyll-a algorithms in oligotrophic and mesotrophic lakes and reservoirs",
+    "title": "Diverse, global and amortised counterfactual explanations for uncertainty estimates",
     "authors": [
-      "M. Werther",
-      "D. Odermatt",
-      "S.G.H. Simis",
-      "D. Gurlin",
-      "D.S.F. Jorge",
-      "H. Loisel",
-      "P.D. Hunter",
-      "A.N. Tyler",
-      "E. Spyrakos"
+      "Dan Ley",
+      "Umang Bhatt",
+      "Adrian Weller"
     ],
-    "doi": "10.1016/j.isprsjprs.2022.06.015",
-    "url": "https://www.scopus.com/pages/publications/85134572435?origin=resultslist",
-    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "abstract": "Remote sensing product uncertainties for phytoplankton chlorophyll-a (chla) concentration in oligotrophic and mesotrophic lakes and reservoirs were characterised across 13 existing algorithms using an in situ dataset of water constituent concentrations, inherent optical properties (IOPs) and remote-sensing reflectance spectra Rrsλ collected from 53 lakes and reservoirs (346 observations; chla concentration s 10 mg m-3, dataset median 2.5 mg m-3). Substantial shortcomings in retrieval accuracy were evident with median absolute percentage differences (MAPD) r 37% and mean absolute differences (MAD) r 1.82 mg m-3. Using the Hyperspectral Imager for the Coastal Ocean (HICO) band configuration improved the accuracies by 10–20% compared to the Ocean and Land Colour Instrument (OLCI) configuration. Retrieval uncertainties were attributed to optical and biogeochemical properties using machine learning models through SHapley Additive exPlanations (SHAP). The chla retrieval uncertainty of most semi-analytical algorithms was primarily determined by phytoplankton absorption and composition. Machine learning chla algorithms showed relatively high sensitivity to light absorption by coloured dissolved organic matter (CDOM) and non-algal pigment particulates (NAP). In contrast, the uncertainties of red/near-infrared algorithms, which aim for lower uncertainty in the presence of CDOM and NAP, were primarily explained through the total absorption by phytoplankton at 673 nm (aÏ•(673)) and variables related to backscatter. Based on these uncertainty characterisations we discuss the suitability of the evaluated algorithm formulations, and we make recommendations for chla estimation improvements in oligo- and mesotrophic lakes and reservoirs. © 2022"
+    "doi": "",
+    "url": "",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "abstract": ""
   },
   {
     "id": "1",
     "year": 2023,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Chemistry"
       ],
       "data_modality": [
-        "graph"
+        "Graph"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
-        "Domain Experts"
+        "Domain experts"
       ]
     },
     "xuq_method": {
@@ -733,10 +670,7 @@
         "aleatoric",
         "epistemic"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -744,7 +678,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -761,11 +695,14 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
@@ -783,17 +720,17 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Autonomous Driving"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "regression",
-        "trajectory prediction"
+        "Regression",
+        "Trajectory prediction"
       ],
       "audience": [
         "Not specified"
@@ -803,9 +740,7 @@
       "uncertainty_type": [
         "epistemic"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -813,7 +748,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "global"
@@ -833,6 +768,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "How does traffic environment quantitatively affect the autonomous driving prediction?",
@@ -854,16 +792,16 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Industrial Engineering"
       ],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -871,10 +809,10 @@
     },
     "xuq_method": {
       "uncertainty_type": [
-        "Not specified"
+        "Unspecified"
       ],
       "uq_method": [
-        "Ensemble / Stochastic Methods"
+        "Ensemble / Stochastic"
       ],
       "uncertainty_estimate": [
         "Interval width / quantiles"
@@ -883,7 +821,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "both"
@@ -900,13 +838,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Monitoring Model Deterioration with Explainable Uncertainty Estimation via Non-parametric Bootstrap",
@@ -924,17 +865,17 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
-        "ML Researchers"
+        "ML researchers"
       ]
     },
     "xuq_method": {
@@ -943,7 +884,7 @@
         "epistemic"
       ],
       "uq_method": [
-        "Representation / Distance-based Methods"
+        "Representation / Distance-based"
       ],
       "uncertainty_estimate": [
         "Distance-based measures"
@@ -952,7 +893,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -966,12 +907,13 @@
       "evaluated": [
         "Yes"
       ],
-      "evaluation_type": [
-        "Anecdotal evidence"
-      ],
+      "evaluation_type": [],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "ScatterUQ: Interactive Uncertainty Visualizations for Multiclass Deep Learning Problems",
@@ -987,21 +929,90 @@
     "abstract": "Recently, uncertainty-aware deep learning methods for multiclass labeling problems have been developed that provide calibrated class prediction probabilities and out-of-distribution (OOD) indicators, letting machine learning (ML) consumers and engineers gauge a model's confidence in its predictions. However, this extra neural network prediction information is challenging to scalably convey visually for arbitrary data sources under multiple uncertainty contexts. To address these challenges, we present ScatterUQ, an interactive system that provides targeted visualizations to allow users to better understand model performance in context-driven uncertainty settings. ScatterUQ leverages recent advances in distance-aware neural networks, together with dimensionality reduction techniques, to construct robust, 2-D scatter plots explaining why a model predicts a test example to be (1) in-distribution and of a particular class, (2) in-distribution but unsure of the class, and (3) out-of-distribution. ML consumers and engineers can visually compare the salient features of test samples with training examples through the use of a 'hover callback' to understand model uncertainty performance and decide follow up courses of action. We demonstrate the effectiveness of ScatterUQ to explain model uncertainty for a multiclass image classification on a distance-aware neural network trained on Fashion-MNIST and tested on Fashion-MNIST (in distribution) and MNIST digits (out of distribution), as well as a deep learning model for a cyber dataset. We quantitatively evaluate dimensionality reduction techniques to optimize our contextually driven UQ visualizations. Our results indicate that the ScatterUQ system should scale to arbitrary, multiclass datasets. Our code is available at https://github.com/mit-ll-responsible-ai/equine-webapp.  © 2023 IEEE."
   },
   {
+    "id": "28",
+    "year": 2023,
+    "general": {
+      "research_type": [
+        "method-oriented"
+      ],
+      "application_domain": [],
+      "data_modality": [
+        "Image"
+      ],
+      "ml_task": [
+        "Classification"
+      ],
+      "audience": [
+        "Not specified"
+      ]
+    },
+    "xuq_method": {
+      "uncertainty_type": [
+        "aleatoric",
+        "epistemic"
+      ],
+      "uq_method": [],
+      "uncertainty_estimate": [
+        "Entropy"
+      ],
+      "integration_type": [
+        "Hybrid"
+      ],
+      "portability": [
+        "model-specific"
+      ],
+      "locality": [
+        "local"
+      ],
+      "explanation_output_type": [
+        "Concept-based"
+      ],
+      "attribution_detail": []
+    },
+    "xuq_evaluation": {
+      "evaluated": [
+        "Yes"
+      ],
+      "evaluation_type": [
+        "Objective evaluation"
+      ],
+      "co12": [
+        "Coherence"
+      ],
+      "benchmarked": [
+        "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
+      ]
+    },
+    "title": "Semantic Attribution for Explainable Uncertainty Quantification",
+    "authors": [
+      "Hanjing Wang",
+      "Shiqiang Wang",
+      "Qiang Ji"
+    ],
+    "doi": "",
+    "url": "",
+    "venue": "International Workshop on Epistemic Uncertainty in Artificial Intelligence",
+    "abstract": ""
+  },
+  {
     "id": "3",
     "year": 2023,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Remote Sensing"
       ],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification",
-        "object detection"
+        "Classification",
+        "Object detection"
       ],
       "audience": [
         "Not specified"
@@ -1011,9 +1022,7 @@
       "uncertainty_type": [
         "epistemic"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -1021,7 +1030,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1038,14 +1047,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Uncertainty Exploration: Toward Explainable SAR Target Detection",
@@ -1062,18 +1073,87 @@
     "abstract": "Deep learning-based synthetic aperture radar (SAR) target detection has been developed for years, with many advanced methods proposed to achieve higher indicators of accuracy and speed. In spite of this, the current deep detectors cannot express the reliability and interpretation in trusting the predictions, which are crucial especially for those ordinary users without much expertise in understanding SAR images. To achieve explainable SAR target detection, it is necessary to answer the following questions: how much should we trust and why cannot we trust the results. With this purpose, we explore the uncertainty for SAR target detection in this article by quantifying the model uncertainty and explaining the ignorance of the detector. First, the Bayesian deep detectors (BDDs) are constructed for uncertainty quantification, answering how much to trust the classification and localization result. Second, an occlusion-based explanation method (U-RISE) for BDD is proposed to account for the SAR scattering features that cause uncertainty or promote trustworthiness. We introduce the probability-based detection quality (PDQ) and multielement decision space for evaluation besides the traditional metrics. The experimental results show that the proposed BDD outperforms the counterpart frequentist object detector, and the output probabilistic results successfully convey the model uncertainty and contribute to more comprehensive decision-making. Furthermore, the proposed U-RISE generates an attribution map with intuitive explanations to reveal the complex scattering phenomena about which BDD is uncertain. We deem our work will facilitate explainable and trustworthy modeling in the field of SAR image understanding and increase user comprehension of model decisions.  © 1980-2012 IEEE."
   },
   {
+    "id": "33",
+    "year": 2023,
+    "general": {
+      "research_type": [
+        "application-oriented"
+      ],
+      "application_domain": [
+        "Medicine"
+      ],
+      "data_modality": [
+        "Time series"
+      ],
+      "ml_task": [
+        "Classification"
+      ],
+      "audience": [
+        "Domain experts"
+      ]
+    },
+    "xuq_method": {
+      "uncertainty_type": [
+        "Unspecified"
+      ],
+      "uq_method": [
+        "Unspecified"
+      ],
+      "uncertainty_estimate": [
+        "Entropy"
+      ],
+      "integration_type": [
+        "Post-hoc"
+      ],
+      "portability": [
+        "model-agnostic"
+      ],
+      "locality": [
+        "local"
+      ],
+      "explanation_output_type": [
+        "uncertainty attribution"
+      ],
+      "attribution_detail": [
+        "Perturbation"
+      ]
+    },
+    "xuq_evaluation": {
+      "evaluated": [
+        "Yes"
+      ],
+      "evaluation_type": [],
+      "co12": [],
+      "benchmarked": [
+        "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
+      ]
+    },
+    "title": "Explaining Uncertainty in AI for Clinical Decision Support Systems",
+    "authors": [
+      "Elisabeth RM Heremans",
+      "Maarten De Vos"
+    ],
+    "doi": "",
+    "url": "",
+    "venue": "Joint European Conference on Machine Learning and Knowledge Discovery in Databases",
+    "abstract": ""
+  },
+  {
     "id": "35",
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -1084,7 +1164,7 @@
         "epistemic"
       ],
       "uq_method": [
-        "Representation / Distance-based Methods"
+        "Representation / Distance-based"
       ],
       "uncertainty_estimate": [
         "Distance-based measures"
@@ -1093,7 +1173,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1111,6 +1191,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "A Simple and Explainable Method for Uncertainty Estimation using Attribute Prototype Networks",
@@ -1132,26 +1215,24 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "text"
+        "Text"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
-        "ML Researchers"
+        "ML researchers"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -1159,7 +1240,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1176,11 +1257,14 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Human-grounded"
+        "Human-centred"
       ],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explaining Prediction Uncertainty in Text Classification: The DUX Approach",
@@ -1198,17 +1282,17 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
-        "Lay / End Users"
+        "Lay users"
       ]
     },
     "xuq_method": {
@@ -1216,7 +1300,7 @@
         "predictive"
       ],
       "uq_method": [
-        "Softmax-based Methods"
+        "Output-based"
       ],
       "uncertainty_estimate": [
         "Probability-based measures"
@@ -1225,7 +1309,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -1240,11 +1324,14 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Human-grounded"
+        "Human-centred"
       ],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explaining Model Confidence Using Counterfactuals",
@@ -1264,17 +1351,17 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular",
-        "text"
+        "Image",
+        "Tabular",
+        "Text"
       ],
       "ml_task": [
-        "classification",
-        "regression"
+        "Classification",
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -1282,11 +1369,11 @@
     },
     "xuq_method": {
       "uncertainty_type": [
-        "other"
+        "aleatoric",
+        "epistemic",
+        "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -1294,8 +1381,8 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific",
-        "model_agnostic"
+        "model-specific",
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -1312,8 +1399,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Context",
@@ -1321,6 +1407,9 @@
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explaining predictive uncertainty with information theoretic shapley values",
@@ -1341,14 +1430,14 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "text"
+        "Text"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -1359,7 +1448,7 @@
         "predictive"
       ],
       "uq_method": [
-        "Representation / Distance-based Methods"
+        "Representation / Distance-based"
       ],
       "uncertainty_estimate": [
         "Variance / standard deviation"
@@ -1368,7 +1457,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1385,14 +1474,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "CUE: An Uncertainty Interpretation Framework for Text Classifiers Built on Pre-Trained Language Models",
@@ -1413,16 +1504,16 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Autonomous Driving"
       ],
       "data_modality": [
-        "structured spatiotemporal data"
+        "Structured spatiotemporal data"
       ],
       "ml_task": [
-        "trajectory prediction"
+        "Trajectory prediction"
       ],
       "audience": [
         "Not specified"
@@ -1432,9 +1523,7 @@
       "uncertainty_type": [
         "epistemic"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Distribution parameters"
       ],
@@ -1442,7 +1531,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1460,6 +1549,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Interpretable Self-Aware Neural Networks for Robust Trajectory Prediction",
@@ -1477,14 +1569,14 @@
     "year": 2023,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -1496,9 +1588,7 @@
         "epistemic",
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation",
         "Entropy"
@@ -1507,7 +1597,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1524,8 +1614,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness",
@@ -1533,6 +1622,9 @@
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Gradient-Based Uncertainty Attribution for Explainable Bayesian Deep Learning",
@@ -1552,14 +1644,14 @@
     "year": 2024,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -1569,9 +1661,7 @@
       "uncertainty_type": [
         "aleatoric"
       ],
-      "uq_method": [
-        "Softmax-based Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -1579,7 +1669,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -1596,14 +1686,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Finding the input features that reduce the entropy of a neural network's prediction",
@@ -1618,71 +1710,148 @@
     "abstract": ""
   },
   {
-    "id": "28",
+    "id": "24",
     "year": 2024,
     "general": {
       "research_type": [
-        "method_oriented"
+        "application-oriented"
       ],
-      "application_domain": [],
+      "application_domain": [
+        "Medicine"
+      ],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Segmentation"
       ],
       "audience": [
-        "Not specified"
+        "Domain experts"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
-        "aleatoric",
-        "epistemic"
+        "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
-        "Entropy"
+        "Distance-based measures"
       ],
       "integration_type": [
-        "Hybrid"
+        "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
-        "local"
+        "global"
       ],
       "explanation_output_type": [
-        "Concept-based"
+        "uncertainty attribution"
       ],
-      "attribution_detail": []
+      "attribution_detail": [
+        "Other"
+      ]
     },
     "xuq_evaluation": {
       "evaluated": [
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
-      "co12": [
-        "Coherence"
-      ],
+      "co12": [],
       "benchmarked": [
-        "Yes"
+        "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
-    "title": "Semantic Attribution for Explainable Uncertainty Quantification",
+    "title": "Interpretability of uncertainty: Exploring cortical lesion segmentation in multiple sclerosis",
     "authors": [
-      "Hanjing Wang",
-      "Shiqiang Wang",
-      "Qiang Ji"
+      "Nataliia Molchanova",
+      "Alessandro Cagol",
+      "Pedro M Gordaliza",
+      "Mario Ocampo-Pineda",
+      "Po-Jui Lu",
+      "Matthias Weigel",
+      "Xinjie Chen",
+      "Adrien Depeursinge",
+      "Cristina Granziera",
+      "Henning Müller",
+      "others"
     ],
     "doi": "",
     "url": "",
-    "venue": "International Workshop on Epistemic Uncertainty in Artificial Intelligence",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+    "abstract": ""
+  },
+  {
+    "id": "41",
+    "year": 2024,
+    "general": {
+      "research_type": [
+        "method-oriented"
+      ],
+      "application_domain": [],
+      "data_modality": [
+        "Tabular"
+      ],
+      "ml_task": [
+        "Classification"
+      ],
+      "audience": [
+        "Lay users"
+      ]
+    },
+    "xuq_method": {
+      "uncertainty_type": [
+        "aleatoric"
+      ],
+      "uq_method": [
+        "Representation / Distance-based"
+      ],
+      "uncertainty_estimate": [
+        "Distance-based measures"
+      ],
+      "integration_type": [
+        "Post-hoc"
+      ],
+      "portability": [
+        "model-specific"
+      ],
+      "locality": [
+        "local"
+      ],
+      "explanation_output_type": [
+        "Example-based"
+      ],
+      "attribution_detail": []
+    },
+    "xuq_evaluation": {
+      "evaluated": [
+        "No"
+      ],
+      "evaluation_type": [],
+      "co12": [],
+      "benchmarked": [
+        "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
+      ]
+    },
+    "title": "L2loRe: a method for explaining the reject option",
+    "authors": [
+      "Clara Punzi",
+      "Roberto Pellungrini",
+      "Fosca Giannotti",
+      "others"
+    ],
+    "doi": "",
+    "url": "",
+    "venue": "CEUR WORKSHOP PROCEEDINGS",
     "abstract": ""
   },
   {
@@ -1690,15 +1859,15 @@
     "year": 2024,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "classification",
-        "regression"
+        "Classification",
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -1708,10 +1877,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -1719,14 +1885,14 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "global"
       ],
       "explanation_output_type": [
-        "uncertainty attribution",
-        "Other/Unspecified"
+        "dependency plots",
+        "uncertainty attribution"
       ],
       "attribution_detail": [
         "Perturbation"
@@ -1737,14 +1903,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Model-agnostic variable importance for predictive uncertainty: an entropy-based approach",
@@ -1760,95 +1928,20 @@
     "abstract": "In order to trust the predictions of a machine learning algorithm, it is necessary to understand the factors that contribute to those predictions. In the case of probabilistic and uncertainty-aware models, it is necessary to understand not only the reasons for the predictions themselves, but also the reasons for the model’s level of confidence in those predictions. In this paper, we show how existing methods in explainability can be extended to uncertainty-aware models and how such extensions can be used to understand the sources of uncertainty in a model’s predictive distribution. In particular, by adapting permutation feature importance, partial dependence plots, and individual conditional expectation plots, we demonstrate that novel insights into model behaviour may be obtained and that these methods can be used to measure the impact of features on both the entropy of the predictive distribution and the log-likelihood of the ground truth labels under that distribution. With experiments using both synthetic and real-world data, we demonstrate the utility of these approaches to understand both the sources of uncertainty and their impact on model performance."
   },
   {
-    "id": "47",
-    "year": 2024,
-    "general": {
-      "research_type": [
-        "method_oriented"
-      ],
-      "application_domain": [],
-      "data_modality": [
-        "image",
-        "text",
-        "multimodal"
-      ],
-      "ml_task": [
-        "classification",
-        "regression"
-      ],
-      "audience": [
-        "ML Researchers",
-        "Lay / End Users"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "predictive"
-      ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Probabilistic / Bayesian Methods"
-      ],
-      "uncertainty_estimate": [
-        "Variance / standard deviation",
-        "Entropy"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_specific"
-      ],
-      "locality": [
-        "local"
-      ],
-      "explanation_output_type": [
-        "uncertainty attribution",
-        "Counterfactual"
-      ],
-      "attribution_detail": [
-        "Counterfactual-based"
-      ]
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "Yes"
-      ],
-      "evaluation_type": [
-        "Functionally-grounded"
-      ],
-      "co12": [
-        "Correctness"
-      ],
-      "benchmarked": [
-        "Yes"
-      ]
-    },
-    "title": "A Framework for Counterfactual Explanation of Predictive Uncertainty in Multimodal Models",
-    "authors": [
-      "Tian Qiu",
-      "Qianmu Li"
-    ],
-    "doi": "10.1109/TNNLS.2024.3476080",
-    "url": "https://ieeexplore.ieee.org/abstract/document/10752826",
-    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-    "abstract": "Both predictive uncertainty estimation and visual explanation are crucial elements in helping humans understand the artificial intelligence (AI) decision-making process and in building trustworthy AI. However, there has been comparatively limited investigation into the intersection of these two domains in multimodal scenarios. In this article, we propose a universal explanation framework to evaluate counterfactual samples of predictive uncertainty in multimodal models. Inspired by multimodal representation learning, our framework leverages a shared latent space of multimodal variational autoencoders (MVAEs) to generate counterfactual explanations (CEs) of predictive uncertainty, enabling us to identify the input features contributing to high predictive uncertainty. To further evaluate the quality of counterfactual samples, we propose a Bayesian local linear approximation (BLLA) method. This method models the overall linear space as an inverse chi-square distribution while representing feature importance and the error term as normal distributions. By doing so, it captures the uncertainty and feature importance of each modality. Through a comprehensive suite of experiments conducted on multimodal classification and regression tasks, we demonstrate that our framework successfully generates accurate CEs of predictive uncertainty, establishes the consistency of feature importance, and comprehensively facilitates users’ comprehension of multimodal model behavior."
-  },
-  {
     "id": "49",
     "year": 2024,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Environmental Science"
       ],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -1858,10 +1951,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Distribution-free Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Interval width / quantiles"
       ],
@@ -1869,7 +1959,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -1889,6 +1979,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Insights into the prediction uncertainty of machine-learning-based digital soil mapping through a local attribution approach",
@@ -1907,16 +2000,16 @@
     "year": 2024,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Civil Engineering"
       ],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -1926,9 +2019,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Interval width / quantiles"
       ],
@@ -1936,7 +2027,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "Unspecified"
       ],
       "locality": [
         "both"
@@ -1956,6 +2047,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "An interpretable probabilistic machine learning model for forecasting compressive strength of oil palm shell-based lightweight aggregate concrete containing fly ash or silica fume",
@@ -1973,14 +2067,14 @@
     "year": 2024,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -1988,10 +2082,10 @@
     },
     "xuq_method": {
       "uncertainty_type": [
-        "other"
+        "predictive"
       ],
       "uq_method": [
-        "Representation / Distance-based Methods"
+        "Representation / Distance-based"
       ],
       "uncertainty_estimate": [
         "Probability-based measures"
@@ -2000,7 +2094,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2018,13 +2112,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Understanding the Dependence of Perception Model Competency on Regions in an Image",
@@ -2042,16 +2139,16 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular",
-        "time series"
+        "Image",
+        "Tabular",
+        "Time series"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -2061,9 +2158,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -2071,7 +2166,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2091,7 +2186,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness",
@@ -2099,6 +2194,9 @@
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explaining predictive uncertainty by exposing second-order effects",
@@ -2118,42 +2216,42 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
-        "Medical"
+        "Medicine"
       ],
       "data_modality": [
-        "text"
+        "Text"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
-        "Domain Experts"
+        "Domain experts"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
-        "predictive"
+        "Unspecified"
       ],
       "uq_method": [
-        "Other"
+        "Supervised uncertainty prediction"
       ],
       "uncertainty_estimate": [
-        "Other"
+        "Categorical measures"
       ],
       "integration_type": [
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
       ],
       "explanation_output_type": [
-        "Other/Unspecified"
+        "natural language"
       ],
       "attribution_detail": []
     },
@@ -2162,11 +2260,14 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Human-grounded"
+        "Human-centred"
       ],
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Uncertainty-aware large language models for explainable disease diagnosis",
@@ -2196,14 +2297,14 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -2213,9 +2314,7 @@
       "uncertainty_type": [
         "epistemic"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -2223,7 +2322,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2243,6 +2342,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Interpret Gaussian process models by using integrated gradients",
@@ -2261,14 +2363,14 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -2278,17 +2380,15 @@
       "uncertainty_type": [
         "aleatoric"
       ],
-      "uq_method": [
-        "Distribution-free Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
-        "Other"
+        "Unspecified"
       ],
       "integration_type": [
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2306,6 +2406,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Neuron explanations for conformal prediction (student abstract)",
@@ -2323,96 +2426,18 @@
     "abstract": ""
   },
   {
-    "id": "24",
-    "year": 2025,
-    "general": {
-      "research_type": [
-        "application_oriented"
-      ],
-      "application_domain": [
-        "Medical"
-      ],
-      "data_modality": [
-        "image"
-      ],
-      "ml_task": [
-        "segmentation"
-      ],
-      "audience": [
-        "Domain Experts"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "predictive"
-      ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
-      "uncertainty_estimate": [
-        "Distance-based measures"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_specific"
-      ],
-      "locality": [
-        "global"
-      ],
-      "explanation_output_type": [
-        "uncertainty attribution"
-      ],
-      "attribution_detail": [
-        "Other"
-      ]
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "Yes"
-      ],
-      "evaluation_type": [
-        "Functionally-grounded",
-        "Anecdotal evidence"
-      ],
-      "co12": [],
-      "benchmarked": [
-        "No"
-      ]
-    },
-    "title": "Interpretability of uncertainty: Exploring cortical lesion segmentation in multiple sclerosis",
-    "authors": [
-      "Nataliia Molchanova",
-      "Alessandro Cagol",
-      "Pedro M Gordaliza",
-      "Mario Ocampo-Pineda",
-      "Po-Jui Lu",
-      "Matthias Weigel",
-      "Xinjie Chen",
-      "Adrien Depeursinge",
-      "Cristina Granziera",
-      "Henning Müller",
-      "others"
-    ],
-    "doi": "",
-    "url": "",
-    "venue": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
-    "abstract": ""
-  },
-  {
     "id": "25",
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -2424,9 +2449,7 @@
         "epistemic",
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -2434,7 +2457,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2451,7 +2474,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness",
@@ -2459,6 +2482,9 @@
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Optimization-Based Uncertainty Attribution Via Learning Informative Perturbations",
@@ -2477,30 +2503,27 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Energy"
       ],
       "data_modality": [
-        "tabular",
-        "time series"
+        "Tabular",
+        "Time series"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
-        "Domain Experts"
+        "Domain experts"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
         "aleatoric"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Distribution parameters"
       ],
@@ -2508,7 +2531,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -2528,6 +2551,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Probabilistic and explainable machine learning for tabular power grid data",
@@ -2548,16 +2574,16 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Chemistry"
       ],
       "data_modality": [
-        "graph"
+        "Graph"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -2567,10 +2593,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation",
         "Distribution parameters"
@@ -2579,8 +2602,8 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific",
-        "model_agnostic"
+        "model-specific",
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -2599,13 +2622,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explainable graph neural networks in chemistry: Combining attribution and uncertainty quantification",
@@ -2625,15 +2651,15 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular"
+        "Image",
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -2643,9 +2669,7 @@
       "uncertainty_type": [
         "aleatoric"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Distribution parameters"
       ],
@@ -2653,8 +2677,8 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific",
-        "model_agnostic"
+        "model-specific",
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -2673,7 +2697,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness",
@@ -2682,6 +2706,9 @@
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Identifying Drivers of Predictive Aleatoric Uncertainty",
@@ -2701,14 +2728,14 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image"
+        "Image"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -2718,9 +2745,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Softmax-based Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Probability-based measures"
       ],
@@ -2728,7 +2753,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "both"
@@ -2746,6 +2771,10 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "no",
+        "Unspecified"
       ]
     },
     "title": "Explaining an Image Classifier with a Generative Model Conditioned by Uncertainty",
@@ -2764,11 +2793,11 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [],
       "audience": [
@@ -2779,9 +2808,7 @@
       "uncertainty_type": [
         "aleatoric"
       ],
-      "uq_method": [
-        "Distribution-free Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Interval width / quantiles"
       ],
@@ -2789,7 +2816,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -2806,13 +2833,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Coherence"
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Input Uncertainty Attribution by Uncertainty Propagation",
@@ -2832,88 +2862,20 @@
     "abstract": "Attributing uncertainties to the input space elevates the trustworthiness and explainability of machine learning applications. This paper proposes a novel method called Smoothness Constrained Attribution (SCA), which uses the uncertainty propagation mechanism to propagate the output uncertainty back to the input space. This input uncertainty attribution relies solely on test-time data, the trained uncertainty-aware Machine Learning (ML) model, and assumes a smooth input space, resulting in an efficient and simple system. SCA is compared to existing input Uncertainty Attribution Mechanisms (iUCAMs) based on eXplainable Artificial Intelligence (XAI) and an oracle reference using heteroscedastic noise in different synthetic datasets. These evaluations demonstrate the robustness and improvements of SCA compared to existing methods."
   },
   {
-    "id": "33",
-    "year": 2025,
-    "general": {
-      "research_type": [
-        "application_oriented"
-      ],
-      "application_domain": [
-        "Medical"
-      ],
-      "data_modality": [
-        "time series"
-      ],
-      "ml_task": [
-        "classification"
-      ],
-      "audience": [
-        "Domain Experts"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "Not specified"
-      ],
-      "uq_method": [
-        "Other"
-      ],
-      "uncertainty_estimate": [
-        "Entropy"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_agnostic"
-      ],
-      "locality": [
-        "local"
-      ],
-      "explanation_output_type": [
-        "uncertainty attribution"
-      ],
-      "attribution_detail": [
-        "Perturbation"
-      ]
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "Yes"
-      ],
-      "evaluation_type": [
-        "Anecdotal evidence"
-      ],
-      "co12": [],
-      "benchmarked": [
-        "No"
-      ]
-    },
-    "title": "Explaining Uncertainty in AI for Clinical Decision Support Systems",
-    "authors": [
-      "Elisabeth RM Heremans",
-      "Maarten De Vos"
-    ],
-    "doi": "",
-    "url": "",
-    "venue": "Joint European Conference on Machine Learning and Knowledge Discovery in Databases",
-    "abstract": ""
-  },
-  {
     "id": "34",
     "year": 2025,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
-        "Medical"
+        "Medicine"
       ],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
         "Not specified"
@@ -2924,7 +2886,7 @@
         "epistemic"
       ],
       "uq_method": [
-        "Other"
+        "Fuzzy logic-based"
       ],
       "uncertainty_estimate": [
         "Entropy"
@@ -2933,7 +2895,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "global"
@@ -2951,6 +2913,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "A Layered Entropy Model for Transparent Uncertainty Quantification in Medical AI: Advancing Trustworthy Decision Support in Small-Data Clinical Settings",
@@ -2964,97 +2929,105 @@
     "abstract": ""
   },
   {
-    "id": "41",
+    "id": "47",
     "year": 2025,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "tabular"
+        "Image",
+        "Text",
+        "Multimodal"
       ],
       "ml_task": [
-        "classification"
+        "Classification",
+        "Regression"
       ],
       "audience": [
-        "Lay / End Users"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "aleatoric"
-      ],
-      "uq_method": [
-        "Representation / Distance-based Methods"
-      ],
-      "uncertainty_estimate": [
-        "Distance-based measures"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_agnostic"
-      ],
-      "locality": [
-        "local"
-      ],
-      "explanation_output_type": [
-        "Example-based"
-      ],
-      "attribution_detail": []
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "No"
-      ],
-      "evaluation_type": [],
-      "co12": [],
-      "benchmarked": [
-        "No"
-      ]
-    },
-    "title": "L2loRe: a method for explaining the reject option",
-    "authors": [
-      "Clara Punzi",
-      "Roberto Pellungrini",
-      "Fosca Giannotti",
-      "others"
-    ],
-    "doi": "",
-    "url": "",
-    "venue": "CEUR WORKSHOP PROCEEDINGS",
-    "abstract": ""
-  },
-  {
-    "id": "7",
-    "year": 2025,
-    "general": {
-      "research_type": [
-        "application_oriented"
-      ],
-      "application_domain": [
-        "Industrial Engineering"
-      ],
-      "data_modality": [
-        "event data"
-      ],
-      "ml_task": [
-        "regression"
-      ],
-      "audience": [
-        "Domain Experts"
+        "ML researchers",
+        "Lay users"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods",
-        "Distribution-free Methods"
+      "uq_method": [],
+      "uncertainty_estimate": [
+        "Variance / standard deviation",
+        "Entropy"
       ],
+      "integration_type": [
+        "Post-hoc"
+      ],
+      "portability": [
+        "model-specific"
+      ],
+      "locality": [
+        "local"
+      ],
+      "explanation_output_type": [
+        "uncertainty attribution",
+        "Counterfactual"
+      ],
+      "attribution_detail": [
+        "Counterfactual-based"
+      ]
+    },
+    "xuq_evaluation": {
+      "evaluated": [
+        "Yes"
+      ],
+      "evaluation_type": [
+        "Objective evaluation"
+      ],
+      "co12": [
+        "Correctness"
+      ],
+      "benchmarked": [
+        "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
+      ]
+    },
+    "title": "A Framework for Counterfactual Explanation of Predictive Uncertainty in Multimodal Models",
+    "authors": [
+      "Tian Qiu",
+      "Qianmu Li"
+    ],
+    "doi": "10.1109/TNNLS.2024.3476080",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10752826",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "abstract": "Both predictive uncertainty estimation and visual explanation are crucial elements in helping humans understand the artificial intelligence (AI) decision-making process and in building trustworthy AI. However, there has been comparatively limited investigation into the intersection of these two domains in multimodal scenarios. In this article, we propose a universal explanation framework to evaluate counterfactual samples of predictive uncertainty in multimodal models. Inspired by multimodal representation learning, our framework leverages a shared latent space of multimodal variational autoencoders (MVAEs) to generate counterfactual explanations (CEs) of predictive uncertainty, enabling us to identify the input features contributing to high predictive uncertainty. To further evaluate the quality of counterfactual samples, we propose a Bayesian local linear approximation (BLLA) method. This method models the overall linear space as an inverse chi-square distribution while representing feature importance and the error term as normal distributions. By doing so, it captures the uncertainty and feature importance of each modality. Through a comprehensive suite of experiments conducted on multimodal classification and regression tasks, we demonstrate that our framework successfully generates accurate CEs of predictive uncertainty, establishes the consistency of feature importance, and comprehensively facilitates users’ comprehension of multimodal model behavior."
+  },
+  {
+    "id": "7",
+    "year": 2025,
+    "general": {
+      "research_type": [
+        "application-oriented"
+      ],
+      "application_domain": [
+        "Industrial Engineering"
+      ],
+      "data_modality": [
+        "Event data"
+      ],
+      "ml_task": [
+        "Regression"
+      ],
+      "audience": [
+        "Domain experts"
+      ]
+    },
+    "xuq_method": {
+      "uncertainty_type": [
+        "predictive"
+      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Interval width / quantiles"
       ],
@@ -3062,7 +3035,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -3082,6 +3055,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Quantifying and explaining machine learning uncertainty in predictive process monitoring: an operations research perspective",
@@ -3100,36 +3076,34 @@
     "year": 2025,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Aviation"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
-        "ML Researchers"
+        "ML researchers"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
-        "Not specified"
+        "Unspecified"
       ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
-        "Other"
+        "Unspecified"
       ],
       "integration_type": [
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "local"
@@ -3144,13 +3118,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Context"
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Counterfactual explanations for remaining useful life estimation within a Bayesian framework",
@@ -3169,17 +3146,17 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular",
-        "time series"
+        "Image",
+        "Tabular",
+        "Time series"
       ],
       "ml_task": [
-        "classification",
-        "regression"
+        "Classification",
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -3189,9 +3166,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -3199,7 +3174,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -3216,13 +3191,16 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness"
       ],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Uncertainty explanation of artificial intelligence models by SHAP",
@@ -3242,16 +3220,16 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Environmental Science"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "time series forecasting"
+        "Time series forecasting"
       ],
       "audience": [
         "Not specified"
@@ -3262,8 +3240,7 @@
         "predictive"
       ],
       "uq_method": [
-        "Probabilistic / Bayesian Methods",
-        "Distribution-free Methods"
+        "Probabilistic / Bayesian"
       ],
       "uncertainty_estimate": [
         "Interval width / quantiles",
@@ -3273,7 +3250,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "Unspecified"
       ],
       "locality": [
         "both"
@@ -3293,6 +3270,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Physics-guided networks for probabilistic hydrodynamic forecasting in canal systems",
@@ -3314,16 +3294,16 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Environmental Science"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -3333,9 +3313,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -3343,7 +3321,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "Unspecified"
       ],
       "locality": [
         "both"
@@ -3363,6 +3341,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Bayesian deep learning framework for pesticide transport modeling with uncertainty quantification",
@@ -3370,7 +3351,7 @@
       "Lang Xiang",
       "Pengfei Qu"
     ],
-    "doi": "",
+    "doi": "10.1016/j.ress.2026.112692",
     "url": "",
     "venue": "Reliability Engineering & System Safety",
     "abstract": ""
@@ -3380,29 +3361,27 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Cybersecurity"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "classification"
+        "Classification"
       ],
       "audience": [
-        "Domain Experts",
-        "ML Researchers"
+        "Domain experts",
+        "ML researchers"
       ]
     },
     "xuq_method": {
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Softmax-based Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Entropy"
       ],
@@ -3410,7 +3389,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "model-agnostic"
       ],
       "locality": [
         "both"
@@ -3426,12 +3405,13 @@
       "evaluated": [
         "Yes"
       ],
-      "evaluation_type": [
-        "Anecdotal evidence"
-      ],
+      "evaluation_type": [],
       "co12": [],
       "benchmarked": [
         "Yes"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "Uncertainty Estimation in Neural Network-enabled Side-channel Analysis and Links to Explainability",
@@ -3449,16 +3429,16 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "method_oriented"
+        "method-oriented"
       ],
       "application_domain": [],
       "data_modality": [
-        "image",
-        "tabular"
+        "Image",
+        "Tabular"
       ],
       "ml_task": [
-        "classification",
-        "regression"
+        "Classification",
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -3469,7 +3449,7 @@
         "predictive"
       ],
       "uq_method": [
-        "Ensemble / Stochastic Methods"
+        "Ensemble / Stochastic"
       ],
       "uncertainty_estimate": [
         "Variance / standard deviation"
@@ -3478,7 +3458,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "local"
@@ -3498,7 +3478,7 @@
         "Yes"
       ],
       "evaluation_type": [
-        "Functionally-grounded"
+        "Objective evaluation"
       ],
       "co12": [
         "Correctness",
@@ -3509,6 +3489,9 @@
       ],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "yes"
       ]
     },
     "title": "No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions",
@@ -3524,90 +3507,20 @@
     "abstract": ""
   },
   {
-    "id": "50",
-    "year": 2026,
-    "general": {
-      "research_type": [
-        "application_oriented"
-      ],
-      "application_domain": [
-        "Energy"
-      ],
-      "data_modality": [
-        "time series"
-      ],
-      "ml_task": [
-        "time series forecasting"
-      ],
-      "audience": [
-        "Not specified"
-      ]
-    },
-    "xuq_method": {
-      "uncertainty_type": [
-        "predictive"
-      ],
-      "uq_method": [
-        "Probabilistic / Bayesian Methods",
-        "Distribution-free Methods"
-      ],
-      "uncertainty_estimate": [
-        "Interval width / quantiles",
-        "Distribution parameters"
-      ],
-      "integration_type": [
-        "Post-hoc"
-      ],
-      "portability": [
-        "model_agnostic"
-      ],
-      "locality": [
-        "local"
-      ],
-      "explanation_output_type": [
-        "uncertainty attribution"
-      ],
-      "attribution_detail": [
-        "Perturbation"
-      ]
-    },
-    "xuq_evaluation": {
-      "evaluated": [
-        "No"
-      ],
-      "evaluation_type": [],
-      "co12": [],
-      "benchmarked": [
-        "No"
-      ]
-    },
-    "title": "Explainable uncertainty quantification in probabilistic wind power forecasting",
-    "authors": [
-      "Ege Kandemir",
-      "Trond Kvamsdal",
-      "Agus Hasan",
-      "Saleh Abdel-Afou Alaliyat"
-    ],
-    "doi": "10.1016/j.mlwa.2026.100957",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666827026001222",
-    "venue": "Machine Learning with Applications",
-    "abstract": "Accurate wind power forecasting and reliable confidence intervals are essential for renewable energy integration and risk-aware grid operation. Forecast uncertainty arises from complex environmental conditions and turbine dynamics. However, conventional data-driven approaches often treat uncertainty as a black box, which limits operational transparency and fails to identify the physical sources of forecast variance. This study presents an explainable uncertainty quantification framework that combines physics-informed modeling, probabilistic deep learning, and sensitivity-based interpretability analysis. An operation-based turbine dynamics model derived from real-world offshore supervisory control and data acquisition (SCADA) measurements is embedded within a residual learning architecture to incorporate turbine operational characteristics into the forecasting process. Heteroscedastic Gaussian neural networks and quantile regression are employed to characterize both symmetric uncertainty and asymmetric operational limits. Unlike conventional probabilistic forecasting approaches, the hybrid framework explicitly associates uncertainty behavior with turbine operating states through sensitivity-driven analysis. The best performing hybrid framework achieves a relative root mean square error (rRMSE) of 3.3386% and a coefficient of determination of 0.9505 in deterministic forecasting. For probabilistic forecasting, the framework attains a normalized continuous ranked probability score (nCRPS) of 0.0057±0.0098. A perturbation-based sensitivity analysis further identifies how forecast uncertainty varies across different power production regimes and turbine control states. The results demonstrate that the hybrid framework improves forecast interpretability while maintaining high predictive accuracy, which supports real-time operational decision-making, dynamic turbine control, and intra-hour grid balancing in modern wind farms."
-  },
-  {
     "id": "51",
     "year": 2026,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Industrial Engineering"
       ],
       "data_modality": [
-        "tabular"
+        "Tabular"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -3617,9 +3530,7 @@
       "uncertainty_type": [
         "predictive"
       ],
-      "uq_method": [
-        "Ensemble / Stochastic Methods"
-      ],
+      "uq_method": [],
       "uncertainty_estimate": [
         "Variance / standard deviation"
       ],
@@ -3627,7 +3538,7 @@
         "Post-hoc"
       ],
       "portability": [
-        "model_agnostic"
+        "Unspecified"
       ],
       "locality": [
         "both"
@@ -3647,6 +3558,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explainable Machine Learning for Predicting Time-to-Failure of Horizontal Pressurized Storage Tanks in Fire Scenarios",
@@ -3668,16 +3582,16 @@
     "year": 2026,
     "general": {
       "research_type": [
-        "application_oriented"
+        "application-oriented"
       ],
       "application_domain": [
         "Environmental Science"
       ],
       "data_modality": [
-        "time series"
+        "Time series"
       ],
       "ml_task": [
-        "regression"
+        "Regression"
       ],
       "audience": [
         "Not specified"
@@ -3688,7 +3602,7 @@
         "epistemic"
       ],
       "uq_method": [
-        "Other"
+        "Fuzzy logic-based"
       ],
       "uncertainty_estimate": [
         "Interval width / quantiles"
@@ -3697,7 +3611,7 @@
         "Intrinsic"
       ],
       "portability": [
-        "model_specific"
+        "model-specific"
       ],
       "locality": [
         "both"
@@ -3715,6 +3629,9 @@
       "co12": [],
       "benchmarked": [
         "No"
+      ],
+      "uncertainty_calibrated": [
+        "Unspecified"
       ]
     },
     "title": "Explainable Uncertainty Quantification for Wastewater Treatment Energy Prediction via Interval Type-2 Neuro-Fuzzy System",

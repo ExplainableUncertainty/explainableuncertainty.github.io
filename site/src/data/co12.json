@@ -6,8 +6,8 @@
       "id": "content",
       "label": "Content",
       "description": "Properties that describe what the explanation contains and how faithful it is to the model.",
-      "color": "var(--color-teal-700)",
-      "bg": "var(--color-teal-100)",
+      "color": "var(--color-indigo-700)",
+      "bg": "var(--color-indigo-100)",
       "values": [
         {
           "value": "Correctness",
@@ -32,7 +32,7 @@
         {
           "value": "Contrastivity",
           "description": "Describes how discriminative the explanation is with respect to other events or targets.",
-          "keyIdea": "Answers \u201cwhy not?\u201d or \u201cwhat if?\u201d questions"
+          "keyIdea": "Answers “why not?” or “what if?” questions"
         },
         {
           "value": "Covariate Complexity",
@@ -45,8 +45,8 @@
       "id": "presentation",
       "label": "Presentation",
       "description": "Properties that describe how the explanation is presented and formatted.",
-      "color": "var(--color-navy-600)",
-      "bg": "var(--color-navy-100)",
+      "color": "var(--color-teal-700)",
+      "bg": "var(--color-teal-100)",
       "values": [
         {
           "value": "Compactness",
@@ -69,8 +69,8 @@
       "id": "user",
       "label": "User",
       "description": "Properties that describe how the explanation relates to the user and their needs.",
-      "color": "var(--color-teal-600)",
-      "bg": "var(--color-teal-50)",
+      "color": "var(--color-sage-700)",
+      "bg": "var(--color-sage-100)",
       "values": [
         {
           "value": "Context",

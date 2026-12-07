@@ -43,28 +43,28 @@ export interface CategoryGroup {
 /** The three category groups and their distinct colors. */
 export const CATEGORY_GROUPS: CategoryGroup[] = [
 	{
-		id: 'ml_task',
+		id: 'research_context',
 		label: 'Research Context',
 		description:
 			'The general properties of the machine learning task of the reviewed studies. This covers whether a study is method- or application-oriented, the application domain it targets, the data modality and ML task it addresses, and the intended target audience of the explanations.',
-		color: 'var(--color-navy-600)',
-		bg: 'var(--color-navy-100)',
+		color: 'var(--color-teal-700)',
+		bg: 'var(--color-teal-100)',
 	},
 	{
 		id: 'xuq_method',
 		label: 'XUQ Methods',
 		description:
 			"Explore the methods used to generate explanations of uncertainty. This covers the type of uncertainty, the UQ method used to generate an uncertainty estimate, the specific uncertainty estimate, how the explanation is integrated with the model, the explanation's portability and locality, and the explanation output type",
-		color: 'var(--color-indigo-700)',
-		bg: 'var(--color-indigo-100)',
+		color: 'var(--color-sage-700)',
+		bg: 'var(--color-sage-100)',
 	},
 	{
 		id: 'xuq_evaluation',
 		label: 'XUQ Evaluation',
 		description:
 			'Browse how the reviewed studies evaluated their explanations of uncertainty. This covers whether the explanations were evaluated in the first place, the type of evaluation performed (functionally-grounded, human-grounded, application-grounded, or anecdotal evidence), the Co-12 properties [1] addressed, and whether the applied XUQ method was benchmarked against other methods',
-		color: 'var(--color-teal-700)',
-		bg: 'var(--color-teal-100)',
+		color: 'var(--color-indigo-700)',
+		bg: 'var(--color-indigo-100)',
 	},
 ];
 
@@ -135,6 +135,7 @@ export function papersForValue(
 		explanation_output_type: 'xuq_method.explanation_output_type',
 		attribution_detail: 'xuq_method.attribution_detail',
 		evaluated: 'xuq_evaluation.evaluated',
+		uncertainty_calibrated: 'xuq_evaluation.uncertainty_calibrated',
 		evaluation_type: 'xuq_evaluation.evaluation_type',
 		co12: 'xuq_evaluation.co12',
 		benchmarked: 'xuq_evaluation.benchmarked',

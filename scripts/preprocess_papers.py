@@ -3,15 +3,17 @@
 preprocess_papers.py — Transform the raw XUQ data into a clean JSON for the website.
 
 Reads:
-  - data/df_struc_1811.csv  (53 papers × binary-flag columns)
+  - data/codings.csv  (papers × binary-flag columns, semicolon-delimited, CP1252)
   - data/included_papers.bib (bibliographic metadata, keyed by paperID)
 
 Writes:
   - site/src/data/papers.json (one object per paper, grouped by taxonomy category)
 
 The CSV is one-hot encoded; this script converts the flags into readable lists of
-category labels (e.g. uncertainty_type: ["predictive", "epistemic"]) and merges in
-the bibliographic fields (title, authors, year, doi, venue) from the BibTeX.
+year/category labels (e.g. uncertainty_type: ["predictive", "epistemic"]) and merges
+in the bibliographic fields (title, authors, year, doi, venue, abstract) from the
+BibTeX. The CSV also carries Title/Authors/Venue/doi columns, which are used as a
+fallback when a BibTeX entry is missing.
 """
 
 import csv
@@ -21,7 +23,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSV_PATH = ROOT / "data" / "df_struc_1811.csv"
+CSV_PATH = ROOT / "data" / "codings.csv"
 BIB_PATH = ROOT / "data" / "included_papers.bib"
 OUT_PATH = ROOT / "site" / "src" / "data" / "papers.json"
 
@@ -323,6 +325,17 @@ DICT_EVALUATION_TYPES = {
 }
 
 
+# Display labels for the attribution techniques (subcategory of
+# 'uncertainty attribution'; matches the site's existing wording).
+DICT_ATTRIBUTION_DETAIL = {
+    "SHAP": "SHAP",
+    "perturbation-based": "Perturbation",
+    "gradient-based": "Gradient-based",
+    "by Counterfactual": "Counterfactual-based",
+    "other": "Other",
+}
+
+
 def map_labels(values: list[str], mapping: dict[str, str]) -> list[str]:
     """Map raw CSV labels to display labels, keeping order stable."""
     return [mapping.get(v, v) for v in values]
@@ -343,27 +356,38 @@ def build_paper(row: dict[str, str], groups: dict[str, list[tuple[str, str]]]) -
 
     # General
     year = row.get("year", "").strip()
-    general_type = collect_true(groups.get("general_type", []), row)
+    general_type = collect_true(groups.get("research_type", []), row)
     application_domain = collect_true(groups.get("application_domain", []), row)
     data_modality = collect_true(groups.get("data_modality", []), row)
-    ml_problem_class = collect_true(groups.get("ml_problem_class", []), row)
-    # Display wording: the CSV's "None / Not specified" is shown as "Not specified".
+    ml_problem_class = collect_true(groups.get("ml_task_type", []), row)
+    # Display wording: the CSV's "Unspecified" stakeholder is shown as "Not specified".
     audience = [
-        "Not specified" if a == "None / Not specified" else a
-        for a in collect_true(groups.get("audience", []), row)
+        "Not specified" if a == "Unspecified" else a
+        for a in collect_true(groups.get("stakeholder", []), row)
     ]
 
     # XUQ methods
     uncertainty_type = collect_true(groups.get("uncertainty_type", []), row)
-    uq_method = map_uq_methods(collect_true(groups.get("uq_method_category", []), row))
+    # Coarse UQ method: use the CSV's uq_method values directly (normalize the
+    # trailing-space variant 'Ensemble / Stochastic ' and deduplicate).
+    uq_method_raw = collect_true(groups.get("uq_method", []), row)
+    uq_method = sorted({v.strip() for v in uq_method_raw if v.strip()})
     uncertainty_estimate = map_labels(
         collect_true(groups.get("uncertainty_estimate", []), row), DICT_UNCERTAINTY_ESTIMATES
     )
     integration_type = collect_true(groups.get("integration_type", []), row)
     portability = collect_true(groups.get("portability", []), row)
     locality = collect_true(groups.get("locality", []), row)
-    explanation_output_type = map_labels(
-        collect_true(groups.get("explanation_output_type", []), row), DICT_OUTPUT_TYPES
+    explanation_output_type = [
+        # Normalize the CSV's 'Uncertainty attribution' to the taxonomy's
+        # lowercase 'uncertainty attribution' (used in anchors/URLs).
+        'uncertainty attribution' if v == 'Uncertainty attribution' else v
+        for v in collect_true(groups.get("explanation_output_type", []), row)
+    ]
+    # Attribution techniques (subcategory of 'uncertainty attribution').
+    attribution_detail = map_labels(
+        collect_true(groups.get("uncertainty_attribution_detail", []), row),
+        DICT_ATTRIBUTION_DETAIL,
     )
 
     # XUQ evaluation
@@ -373,7 +397,8 @@ def build_paper(row: dict[str, str], groups: dict[str, list[tuple[str, str]]]) -
     )
     co12 = collect_true(groups.get("Co-12", []), row)
     benchmarked = collect_true(groups.get("benchmarked", []), row)
-    attribution_detail = collect_true(groups.get("attribution_detail", []), row)
+    # Whether the uncertainty estimate itself is calibrated (new category).
+    uncertainty_calibrated = collect_true(groups.get("uncertainty_calibrated", []), row)
 
     return {
         "id": paper_id,
@@ -402,6 +427,8 @@ def build_paper(row: dict[str, str], groups: dict[str, list[tuple[str, str]]]) -
             "evaluation_type": evaluation_type,
             "co12": co12,
             "benchmarked": benchmarked,
+            # New category: whether the uncertainty estimate is calibrated.
+            "uncertainty_calibrated": uncertainty_calibrated,
         },
     }
 
@@ -410,8 +437,8 @@ def build_paper(row: dict[str, str], groups: dict[str, list[tuple[str, str]]]) -
 # Main
 # ---------------------------------------------------------------------------
 def main() -> None:
-    # Read CSV
-    with open(CSV_PATH, newline="", encoding="utf-8") as f:
+    # Read CSV (CP1252: the export contains Windows-encoded characters)
+    with open(CSV_PATH, newline="", encoding="cp1252") as f:
         reader = csv.DictReader(f, delimiter=";")
         header = reader.fieldnames or []
         rows = list(reader)
@@ -427,14 +454,21 @@ def main() -> None:
         pid = paper["id"]
 
         bib = bib_entries.get(pid, {})
-        paper["title"] = clean_bib_value(bib.get("title", ""))
-        paper["authors"] = parse_authors(bib.get("author", ""))
-        paper["doi"] = clean_bib_value(bib.get("doi", ""))
+        # Bibliographic fields: prefer BibTeX, fall back to the CSV columns.
+        paper["title"] = clean_bib_value(bib.get("title", "")) or row.get("Title", "").strip()
+        paper["authors"] = parse_authors(bib.get("author", "")) or [
+            a.strip() for a in row.get("Authors", "").split(";") if a.strip()
+        ] or [a.strip() for a in row.get("Authors", "").split(",") if a.strip()]
+        paper["doi"] = clean_bib_value(bib.get("doi", "")) or row.get("doi", "").strip()
         paper["url"] = clean_bib_value(bib.get("url", ""))
         # Venue: journal for articles, booktitle for inproceedings
         venue = bib.get("journal") or bib.get("booktitle") or ""
-        paper["venue"] = clean_bib_value(venue)
+        paper["venue"] = clean_bib_value(venue) or row.get("Venue", "").strip()
         paper["abstract"] = clean_bib_value(bib.get("abstract", ""))
+        # Year comes from the BibTeX (the CSV has no year column).
+        if paper["year"] is None:
+            bib_year = str(bib.get("year", "")).strip()
+            paper["year"] = int(bib_year) if bib_year.isdigit() else None
 
         papers.append(paper)
 

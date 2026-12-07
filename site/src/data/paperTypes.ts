@@ -33,11 +33,13 @@ export interface Paper {
 		evaluation_type: string[];
 		co12: string[];
 		benchmarked: string[];
+		/** Whether the uncertainty estimate itself is calibrated. */
+		uncertainty_calibrated: string[];
 	};
 }
 
 /** The three (plus general) overarching column groups. */
-export type ColumnGroup = 'general' | 'ml_task' | 'xuq_method' | 'xuq_evaluation';
+export type ColumnGroup = 'general' | 'research_context' | 'xuq_method' | 'xuq_evaluation';
 
 /** A single table column definition. */
 export interface ColumnDef {
@@ -75,13 +77,13 @@ export interface GroupDef {
 /** The column groups and their colors. */
 export const GROUPS: GroupDef[] = [
 	{ id: 'general', label: 'General', color: 'var(--color-gray-600)', bg: 'var(--color-gray-100)' },
-	{ id: 'ml_task', label: 'Research Context', color: 'var(--color-navy-500)', bg: 'var(--color-navy-100)' },
-	{ id: 'xuq_method', label: 'XUQ Method', color: 'var(--color-indigo-700)', bg: 'var(--color-indigo-100)' },
-	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-teal-700)', bg: 'var(--color-teal-100)' },
+	{ id: 'research_context', label: 'Research Context', color: 'var(--color-teal-700)', bg: 'var(--color-teal-100)' },
+	{ id: 'xuq_method', label: 'XUQ Method', color: 'var(--color-sage-700)', bg: 'var(--color-sage-100)' },
+	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-indigo-700)', bg: 'var(--color-indigo-100)' },
 ];
 
 /** The three category tables shown in the paper explorer (general is always shown). */
-export const TABLE_GROUPS: ColumnGroup[] = ['ml_task', 'xuq_method', 'xuq_evaluation'];
+export const TABLE_GROUPS: ColumnGroup[] = ['research_context', 'xuq_method', 'xuq_evaluation'];
 
 /** Get the columns for a given table: the general columns + that group's columns. */
 export function getTableColumns(group: ColumnGroup): ColumnDef[] {
@@ -107,12 +109,13 @@ export const COLUMNS: ColumnDef[] = [
 	{ key: 'doi', label: 'DOI', group: 'general', path: 'doi', isList: false, always: true },
 	{ key: 'venue', label: 'Venue', group: 'general', path: 'venue', isList: false, always: true },
 
-	// ---- ML Task Properties ----
-	{ key: 'research_type', label: 'Research Type', group: 'ml_task', path: 'general.research_type', isList: true },
-	{ key: 'application_domain', label: 'Application Domain', group: 'ml_task', path: 'general.application_domain', isList: true },
-	{ key: 'data_modality', label: 'Data Modality', group: 'ml_task', path: 'general.data_modality', isList: true },
-	{ key: 'ml_task', label: 'ML Task', group: 'ml_task', path: 'general.ml_task', isList: true },
-	{ key: 'audience', label: 'Audience', group: 'ml_task', path: 'general.audience', isList: true },
+	// ---- Research Context ----
+	{ key: 'research_type', label: 'Research Type', group: 'research_context', path: 'general.research_type', isList: true },
+	{ key: 'application_domain', label: 'Application Domain', group: 'research_context', path: 'general.application_domain', isList: true },
+	{ key: 'data_modality', label: 'Data Modality', group: 'research_context', path: 'general.data_modality', isList: true },
+	// 'ml_task' is a category (label) inside the research_context group.
+	{ key: 'ml_task', label: 'ML Task', group: 'research_context', path: 'general.ml_task', isList: true },
+	{ key: 'audience', label: 'Audience', group: 'research_context', path: 'general.audience', isList: true },
 
 	// ---- XUQ Method ----
 	{ key: 'uncertainty_type', label: 'Uncertainty Type', group: 'xuq_method', path: 'xuq_method.uncertainty_type', isList: true },
@@ -129,6 +132,7 @@ export const COLUMNS: ColumnDef[] = [
 
 	// ---- XUQ Evaluation ----
 	{ key: 'evaluated', label: 'Evaluation conducted?', group: 'xuq_evaluation', path: 'xuq_evaluation.evaluated', isList: true },
+	{ key: 'uncertainty_calibrated', label: 'Uncertainty Calibrated', group: 'xuq_evaluation', path: 'xuq_evaluation.uncertainty_calibrated', isList: true },
 	{ key: 'evaluation_type', label: 'Evaluation Type', group: 'xuq_evaluation', path: 'xuq_evaluation.evaluation_type', isList: true },
 	{ key: 'co12', label: 'Co-12 Properties', group: 'xuq_evaluation', path: 'xuq_evaluation.co12', isList: true },
 	{ key: 'benchmarked', label: 'Benchmarked', group: 'xuq_evaluation', path: 'xuq_evaluation.benchmarked', isList: true },
@@ -173,12 +177,12 @@ export function getGroup(groupId: ColumnGroup): GroupDef {
  */
 export function labelColor(groupId: ColumnGroup): string {
 	switch (groupId) {
-		case 'ml_task':
-			return 'var(--color-navy-600)';
-		case 'xuq_method':
-			return 'var(--color-indigo-700)';
-		case 'xuq_evaluation':
+		case 'research_context':
 			return 'var(--color-teal-700)';
+		case 'xuq_method':
+			return 'var(--color-sage-700)';
+		case 'xuq_evaluation':
+			return 'var(--color-indigo-700)';
 		case 'general':
 		default:
 			return 'var(--color-gray-600)';
@@ -188,12 +192,12 @@ export function labelColor(groupId: ColumnGroup): string {
 /** Background tint for a label of a given group. */
 export function labelBg(groupId: ColumnGroup): string {
 	switch (groupId) {
-		case 'ml_task':
-			return 'var(--color-navy-100)';
-		case 'xuq_method':
-			return 'var(--color-indigo-100)';
-		case 'xuq_evaluation':
+		case 'research_context':
 			return 'var(--color-teal-100)';
+		case 'xuq_method':
+			return 'var(--color-sage-100)';
+		case 'xuq_evaluation':
+			return 'var(--color-indigo-100)';
 		case 'general':
 		default:
 			return 'var(--color-gray-100)';

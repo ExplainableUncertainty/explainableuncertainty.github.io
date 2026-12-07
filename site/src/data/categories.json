@@ -5,17 +5,17 @@
     {
       "id": "research_type",
       "label": "Research Type",
-      "group": "ml_task",
+      "group": "research_context",
       "description": "Describes whether the study's primary objective is to develop, extend, or evaluate XUQ methods (method-oriented) or to address a specific problem within a particular application domain using XUQ (application-oriented).",
       "values": [
         {
-          "value": "application_oriented",
-          "summary": "XUQ is applied to address a specific problem within an application domain.",
+          "value": "application-oriented",
+          "summary": "The study applies ML to a specific application.",
           "label": "Application-oriented"
         },
         {
-          "value": "method_oriented",
-          "summary": "The study develops, extends, or evaluates XUQ methods.",
+          "value": "method-oriented",
+          "summary": "The study proposes or evaluates ML methods.",
           "label": "Method-oriented"
         }
       ]
@@ -23,28 +23,13 @@
     {
       "id": "application_domain",
       "label": "Application Domain",
-      "group": "ml_task",
+      "group": "research_context",
       "description": "The real-world application domain in which XUQ is employed (for application-oriented studies).",
       "values": [
         {
-          "value": "Medical",
+          "value": "Chemistry",
           "summary": "",
-          "label": "Medical"
-        },
-        {
-          "value": "Environmental Science",
-          "summary": "",
-          "label": "Environmental science"
-        },
-        {
-          "value": "Industrial Engineering",
-          "summary": "",
-          "label": "Industrial engineering"
-        },
-        {
-          "value": "Autonomous Driving",
-          "summary": "",
-          "label": "Autonomous driving"
+          "label": "Chemistry"
         },
         {
           "value": "Remote Sensing",
@@ -52,19 +37,14 @@
           "label": "Remote sensing"
         },
         {
-          "value": "Chemistry",
-          "summary": "",
-          "label": "Chemistry"
-        },
-        {
-          "value": "Energy",
-          "summary": "",
-          "label": "Energy"
-        },
-        {
           "value": "Civil Engineering",
           "summary": "",
           "label": "Civil engineering"
+        },
+        {
+          "value": "Autonomous Driving",
+          "summary": "",
+          "label": "Autonomous driving"
         },
         {
           "value": "Aviation",
@@ -72,55 +52,75 @@
           "label": "Aviation"
         },
         {
+          "value": "Medicine",
+          "summary": "",
+          "label": "Medicine"
+        },
+        {
+          "value": "Environmental Science",
+          "summary": "",
+          "label": "Environmental science"
+        },
+        {
           "value": "Cybersecurity",
           "summary": "",
           "label": "Cybersecurity"
+        },
+        {
+          "value": "Industrial Engineering",
+          "summary": "",
+          "label": "Industrial engineering"
+        },
+        {
+          "value": "Energy",
+          "summary": "",
+          "label": "Energy"
         }
       ]
     },
     {
       "id": "data_modality",
       "label": "Data Modality",
-      "group": "ml_task",
+      "group": "research_context",
       "description": "The type of data the XUQ method operates on.",
       "values": [
         {
-          "value": "image",
+          "value": "Image",
           "summary": "",
           "label": "Image"
         },
         {
-          "value": "tabular",
+          "value": "Tabular",
           "summary": "",
           "label": "Tabular"
         },
         {
-          "value": "time series",
+          "value": "Time series",
           "summary": "",
           "label": "Time series"
         },
         {
-          "value": "text",
+          "value": "Text",
           "summary": "",
           "label": "Text"
         },
         {
-          "value": "graph",
+          "value": "Graph",
           "summary": "",
           "label": "Graph"
         },
         {
-          "value": "structured spatiotemporal data",
+          "value": "Structured spatiotemporal data",
           "summary": "",
           "label": "Structured spatiotemporal data"
         },
         {
-          "value": "multimodal",
+          "value": "Multimodal",
           "summary": "",
           "label": "Multimodal"
         },
         {
-          "value": "event data",
+          "value": "Event data",
           "summary": "",
           "label": "Event data"
         }
@@ -129,36 +129,36 @@
     {
       "id": "ml_task",
       "label": "ML Task",
-      "group": "ml_task",
+      "group": "research_context",
       "description": "Describes the ML task addressed by the study.",
       "values": [
         {
-          "value": "classification",
+          "value": "Classification",
           "summary": "",
           "label": "Classification"
         },
         {
-          "value": "regression",
+          "value": "Regression",
           "summary": "",
           "label": "Regression"
         },
         {
-          "value": "time series forecasting",
-          "summary": "",
-          "label": "Time series forecasting"
-        },
-        {
-          "value": "trajectory prediction",
+          "value": "Trajectory prediction",
           "summary": "",
           "label": "Trajectory prediction"
         },
         {
-          "value": "segmentation",
+          "value": "Time series forecasting",
+          "summary": "",
+          "label": "Time series forecasting"
+        },
+        {
+          "value": "Segmentation",
           "summary": "",
           "label": "Segmentation"
         },
         {
-          "value": "object detection",
+          "value": "Object detection",
           "summary": "",
           "label": "Object detection"
         }
@@ -167,23 +167,23 @@
     {
       "id": "audience",
       "label": "Audience",
-      "group": "ml_task",
+      "group": "research_context",
       "description": "The intended target audience of the explanations, if mentioned.",
       "values": [
         {
-          "value": "Domain Experts",
+          "value": "Domain experts",
           "summary": "",
           "label": "Domain experts"
         },
         {
-          "value": "ML Researchers",
+          "value": "ML researchers",
           "summary": "",
           "label": "ML researchers"
         },
         {
-          "value": "Lay / End Users",
+          "value": "Lay users",
           "summary": "",
-          "label": "Lay / end users"
+          "label": "Lay users"
         },
         {
           "value": "Labelers",
@@ -204,29 +204,24 @@
       "description": "The type of uncertainty that is explained.",
       "values": [
         {
-          "value": "predictive",
-          "summary": "Overall predictive uncertainty (aleatoric + epistemic).",
-          "label": "Predictive"
-        },
-        {
-          "value": "epistemic",
-          "summary": "Uncertainty due to the model's lack of knowledge.",
-          "label": "Epistemic"
-        },
-        {
           "value": "aleatoric",
-          "summary": "Irreducible uncertainty inherent in the data.",
+          "summary": "Uncertainty from the data (noise).",
           "label": "Aleatoric"
         },
         {
-          "value": "other",
-          "summary": "Other uncertainty types.",
-          "label": "Other"
+          "value": "epistemic",
+          "summary": "Uncertainty from the model (knowledge).",
+          "label": "Epistemic"
         },
         {
-          "value": "Not specified",
-          "summary": "The uncertainty type is not clearly specified in the paper.",
-          "label": "Not specified"
+          "value": "predictive",
+          "summary": "Uncertainty of the prediction.",
+          "label": "Predictive"
+        },
+        {
+          "value": "Unspecified",
+          "summary": "The uncertainty type is not specified.",
+          "label": "Unspecified"
         }
       ]
     },
@@ -237,34 +232,39 @@
       "description": "The method used to generate the uncertainty estimate.",
       "values": [
         {
-          "value": "Ensemble / Stochastic Methods",
-          "summary": "Uncertainty from disagreement across multiple model instances or stochastic inference runs (e.g., MC dropout, deep ensembles).",
-          "label": "Ensemble / stochastic methods"
+          "value": "Supervised uncertainty prediction",
+          "summary": "Uncertainty is predicted by a supervised model.",
+          "label": "Supervised uncertainty prediction"
         },
         {
-          "value": "Probabilistic / Bayesian Methods",
-          "summary": "Uncertainty from explicitly modelling probability distributions over parameters or predictions (e.g., BNNs, Gaussian processes).",
-          "label": "Probabilistic / Bayesian methods"
+          "value": "Output-based",
+          "summary": "Uncertainty derived from the model output (e.g. softmax entropy).",
+          "label": "Output-based"
         },
         {
-          "value": "Softmax-based Methods",
-          "summary": "Uncertainty derived directly from the model's deterministic outputs, typically the softmax confidence or entropy.",
-          "label": "Softmax-based methods"
+          "value": "Representation / Distance-based",
+          "summary": "Uncertainty from representation or distance measures.",
+          "label": "Representation / Distance-based"
         },
         {
-          "value": "Distribution-free Methods",
-          "summary": "Uncertainty quantified without parametric assumptions about the predictive distribution (e.g., conformal prediction, quantile regression).",
-          "label": "Distribution-free methods"
+          "value": "Fuzzy logic-based",
+          "summary": "Uncertainty estimated with fuzzy logic systems.",
+          "label": "Fuzzy logic-based"
         },
         {
-          "value": "Representation / Distance-based Methods",
-          "summary": "Uncertainty based on the position or similarity of a sample within a learned representation space (e.g., VAEs).",
-          "label": "Representation / distance-based methods"
+          "value": "Ensemble / Stochastic",
+          "summary": "Uncertainty from ensembles or stochastic methods.",
+          "label": "Ensemble / Stochastic"
         },
         {
-          "value": "Other",
-          "summary": "Other or unspecified UQ methods.",
-          "label": "Other"
+          "value": "Probabilistic / Bayesian",
+          "summary": "Uncertainty from probabilistic or Bayesian methods.",
+          "label": "Probabilistic / Bayesian"
+        },
+        {
+          "value": "Unspecified",
+          "summary": "The UQ method is not specified.",
+          "label": "Unspecified"
         }
       ]
     },
@@ -275,39 +275,44 @@
       "description": "The specific uncertainty estimate that is explained.",
       "values": [
         {
-          "value": "Entropy",
-          "summary": "Uncertainty quantified as entropy of predictions.",
-          "label": "Entropy"
-        },
-        {
           "value": "Variance / standard deviation",
-          "summary": "Uncertainty quantified as variance or standard deviation.",
+          "summary": "Variance or standard deviation of the prediction.",
           "label": "Variance / standard deviation"
         },
         {
+          "value": "Entropy",
+          "summary": "Entropy of the predictive distribution.",
+          "label": "Entropy"
+        },
+        {
           "value": "Interval width / quantiles",
-          "summary": "Uncertainty quantified as prediction-interval widths or quantiles.",
+          "summary": "Width of prediction intervals or quantiles.",
           "label": "Interval width / quantiles"
         },
         {
-          "value": "Distribution parameters",
-          "summary": "Uncertainty quantified as parameters of a fitted distribution.",
-          "label": "Distribution parameters"
-        },
-        {
           "value": "Probability-based measures",
-          "summary": "Uncertainty quantified as probabilities or confidence scores.",
+          "summary": "Probability or confidence scores.",
           "label": "Probability-based measures"
         },
         {
           "value": "Distance-based measures",
-          "summary": "Uncertainty quantified as distances in a representation or output space.",
+          "summary": "Distance-based uncertainty measures.",
           "label": "Distance-based measures"
         },
         {
-          "value": "Other",
-          "summary": "Other uncertainty estimates",
-          "label": "Other"
+          "value": "Distribution parameters",
+          "summary": "Parameters of the predictive distribution.",
+          "label": "Distribution parameters"
+        },
+        {
+          "value": "Categorical measures",
+          "summary": "Categorical uncertainty measures.",
+          "label": "Categorical measures"
+        },
+        {
+          "value": "Unspecified",
+          "summary": "The uncertainty estimate is not specified.",
+          "label": "Unspecified"
         }
       ]
     },
@@ -341,14 +346,19 @@
       "description": "Describes whether the XUQ method can be applied to any model or only to specific models or model classes.",
       "values": [
         {
-          "value": "model_agnostic",
-          "summary": "Applicable to any black-box model.",
+          "value": "model-specific",
+          "summary": "The explanation method works only for the specific UQ model.",
+          "label": "Model-specific"
+        },
+        {
+          "value": "model-agnostic",
+          "summary": "The explanation method works for any UQ model.",
           "label": "Model-agnostic"
         },
         {
-          "value": "model_specific",
-          "summary": "Restricted to a specific model class or architecture.",
-          "label": "Model-specific"
+          "value": "Unspecified",
+          "summary": "Portability is not specified.",
+          "label": "Unspecified"
         }
       ]
     },
@@ -407,11 +417,6 @@
           "label": "Example-based"
         },
         {
-          "value": "Other/Unspecified",
-          "summary": "Other explanation output types.",
-          "label": "Other/Unspecified"
-        },
-        {
           "value": "Perturbation",
           "summary": "Attribution computed by perturbing inputs and observing changes in uncertainty.",
           "label": "Perturbation-based attribution",
@@ -445,6 +450,16 @@
           "label": "Other attribution methods",
           "subcategoryOf": "uncertainty attribution",
           "dataPath": "xuq_method.attribution_detail"
+        },
+        {
+          "value": "dependency plots",
+          "summary": "Explanations presented as dependency or importance plots.",
+          "label": "Dependency plots"
+        },
+        {
+          "value": "natural language",
+          "summary": "Explanations presented in natural language.",
+          "label": "Natural language"
         }
       ]
     },
@@ -467,25 +482,43 @@
       ]
     },
     {
+      "id": "uncertainty_calibrated",
+      "label": "Uncertainty Calibrated",
+      "group": "xuq_evaluation",
+      "description": "Describes whether the uncertainty estimate itself is calibrated.",
+      "values": [
+        {
+          "value": "yes",
+          "summary": "The uncertainty estimate is calibrated.",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "summary": "The uncertainty estimate is not calibrated.",
+          "label": "No"
+        },
+        {
+          "value": "Unspecified",
+          "summary": "Calibration is not specified.",
+          "label": "Unspecified"
+        }
+      ]
+    },
+    {
       "id": "evaluation_type",
       "label": "Evaluation Type",
       "group": "xuq_evaluation",
       "description": "The type of evaluation performed.",
       "values": [
         {
-          "value": "Functionally-grounded",
+          "value": "Objective evaluation",
           "summary": "Evaluation using quantitative proxy metrics.",
-          "label": "Functionally-grounded"
+          "label": "Objective evaluation"
         },
         {
-          "value": "Human-grounded",
-          "summary": "Evaluation involving user studies with laypeople on simplified tasks.",
-          "label": "Human-grounded"
-        },
-        {
-          "value": "Anecdotal evidence",
-          "summary": "Evaluation via anecdotal evidence as defined by Nauta et al. [2] (\"showing individual, convincing examples that pass the first test of having face-validity\").",
-          "label": "Anecdotal evidence"
+          "value": "Human-centred",
+          "summary": "Evaluation involving human participants.",
+          "label": "Human-centred"
         }
       ]
     },

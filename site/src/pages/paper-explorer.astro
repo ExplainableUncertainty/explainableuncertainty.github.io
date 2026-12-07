@@ -34,7 +34,7 @@ function mergedCellLabels(paper: Paper, colKey: string): { main: string; details
 
 // Table labels for the switcher.
 const TABLE_LABELS: Record<ColumnGroup, string> = {
-	ml_task: 'Research Context',
+	research_context: 'Research Context',
 	xuq_method: 'XUQ Methods',
 	xuq_evaluation: 'XUQ Evaluation',
 	general: 'General',
@@ -310,7 +310,7 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 	const filterCount = document.querySelector<HTMLElement>('[data-filter-count]');
 	const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-table-tab]'));
 
-	let activeTable: ColumnGroup = 'ml_task';
+	let activeTable: ColumnGroup = 'research_context';
 	let searchTerm = '';
 	// Active label filters: { columnKey: Set<label> }
 	const labelFilters = new Map<string, Set<string>>();
@@ -367,7 +367,7 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 	}
 
 	tabs.forEach((tab) => {
-		tab.addEventListener('click', () => switchTable((tab.dataset.tableTab as ColumnGroup) ?? 'ml_task'));
+		tab.addEventListener('click', () => switchTable((tab.dataset.tableTab as ColumnGroup) ?? 'research_context'));
 	});
 
 	// ---- Label filtering ----
@@ -737,7 +737,7 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 
 	/** Category page path for a column group (for cross-links to the taxonomy). */
 	const GROUP_PAGE: Record<string, string> = {
-		ml_task: '/research-context',
+		research_context: '/research-context',
 		xuq_method: '/xuq-methods',
 		xuq_evaluation: '/xuq-evaluation',
 	};
@@ -1283,17 +1283,17 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		background: var(--color-gray-100);
 		color: var(--color-gray-800);
 	}
-	.th--ml_task {
-			background: var(--color-navy-100);
-			color: var(--color-navy-800);
-		}
-		.th--xuq_method {
-			background: var(--color-indigo-100);
-			color: var(--color-indigo-800);
-		}
-		.th--xuq_evaluation {
+	.th--research_context {
 			background: var(--color-teal-100);
 			color: var(--color-teal-800);
+		}
+		.th--xuq_method {
+			background: var(--color-sage-100);
+			color: var(--color-sage-800);
+		}
+		.th--xuq_evaluation {
+			background: var(--color-indigo-100);
+			color: var(--color-indigo-800);
 		}
 
 		.th__label {

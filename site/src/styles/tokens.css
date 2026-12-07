@@ -2,64 +2,124 @@
    Teal + dark blue academic palette. */
 
 :root {
-	/* ---- Color palette: teal & dark blue ---- */
-	--color-teal-50: #e6f7f6;
-	--color-teal-100: #c2ece9;
-	--color-teal-200: #8fdcd7;
-	--color-teal-300: #5cc9c3;
-	--color-teal-400: #2fb3ad;
-	--color-teal-500: #1a9c96;
-	--color-teal-600: #14807b;
-	--color-teal-700: #116662;
-	--color-teal-800: #0e4f4c;
-	--color-teal-900: #0b3a38;
+	/* ---- PRIMARY: Forest #005962 (main brand colour) ---- */
+	--color-teal-50: #e6eeef;
+	--color-teal-100: #ccdee0;
+	--color-teal-200: #99bdc0;
+	--color-teal-300: #669ba1;
+	--color-teal-400: #337a81;
+	--color-teal-500: #1a6a72;
+	--color-teal-600: #0a6170;
+	--color-teal-700: #005962;
+	--color-teal-800: #00474e;
+	--color-teal-900: #00353b;
 
-	--color-navy-50: #e8edf5;
-	--color-navy-100: #c6d2e4;
-	--color-navy-200: #9db1cd;
-	--color-navy-300: #748fb4;
-	--color-navy-400: #55749e;
-	--color-navy-500: #3d5a85;
-	--color-navy-600: #2f476b;
-	--color-navy-700: #243653;
-	--color-navy-800: #1b2940;
-	--color-navy-900: #131e30;
-	--color-navy-950: #0c1422;
+	/* ---- PRIMARY: Dark Forest #00393f (text colour / second dark) ---- */
+	--color-navy-50: #e5ebec;
+	--color-navy-100: #ccd7d9;
+	--color-navy-200: #99b0b2;
+	--color-navy-300: #66888c;
+	--color-navy-400: #336165;
+	--color-navy-500: #004d52;
+	--color-navy-600: #004349;
+	--color-navy-700: #00393f;
+	--color-navy-800: #002d32;
+	--color-navy-900: #002125;
+	--color-navy-950: #001418;
 
-	/* ---- Indigo (third group hue: XUQ Evaluation) ----
-	   Distinct from teal (Research Context) and navy (XUQ Methods). */
-	--color-indigo-50: #eef0fb;
-	--color-indigo-100: #d9ddf5;
-	--color-indigo-200: #b4bcea;
-	--color-indigo-300: #8b97dd;
-	--color-indigo-400: #6673cf;
-	--color-indigo-500: #4c56bd;
-	--color-indigo-600: #3d45a1;
-	--color-indigo-700: #30367f;
-	--color-indigo-800: #252a5e;
-	--color-indigo-900: #1a1e42;
+	/* ---- SECONDARY: Spark #e1425c (pink/red) ---- */
+	--color-indigo-50: #fcecef;
+	--color-indigo-100: #f9d9de;
+	--color-indigo-200: #f2b3bf;
+	--color-indigo-300: #ea8d9f;
+	--color-indigo-400: #e3667c;
+	--color-indigo-500: #e2546b;
+	--color-indigo-600: #e1425c;
+	--color-indigo-700: #d13a53;
+	--color-indigo-800: #b43349;
+	--color-indigo-900: #a1253a;
 
-	/* ---- Neutral gray (used for general info) ---- */
+	/* ---- SECONDARY: Carrots #e67127 (orange) ---- */
+	--color-orange-50: #fcf1e9;
+	--color-orange-100: #fae3d4;
+	--color-orange-200: #f5c6a9;
+	--color-orange-300: #f0aa7d;
+	--color-orange-400: #eb8d52;
+	--color-orange-500: #e97f3d;
+	--color-orange-600: #e67127;
+	--color-orange-700: #c25f21;
+	--color-orange-800: #9d4b1b;
+	--color-orange-900: #783815;
+
+	/* ---- SECONDARY: Berries #9d6585 (mauve) ---- */
+	--color-mauve-50: #f5f0f3;
+	--color-mauve-100: #ebe0e7;
+	--color-mauve-200: #d6c1ce;
+	--color-mauve-300: #c4a3b6;
+	--color-mauve-400: #b1849d;
+	--color-mauve-500: #a77491;
+	--color-mauve-600: #9d6585;
+	--color-mauve-700: #84566f;
+	--color-mauve-800: #6b4759;
+	--color-mauve-900: #523843;
+
+	/* ---- PRIMARY: Jade #508785 (sage teal) ---- */
+	--color-sage-50: #edf3f3;
+	--color-sage-100: #dce7e7;
+	--color-sage-200: #b9cfce;
+	--color-sage-300: #96b7b6;
+	--color-sage-400: #739f9d;
+	--color-sage-500: #629391;
+	--color-sage-600: #508785;
+	--color-sage-700: #437270;
+	--color-sage-800: #365c5b;
+	--color-sage-900: #294544;
+
+	/* ---- SECONDARY: Corn #eba325 (mustard) ---- */
+	--color-mustard-50: #fdf6e9;
+	--color-mustard-100: #fbedd4;
+	--color-mustard-200: #f7daa8;
+	--color-mustard-300: #f3c87d;
+	--color-mustard-400: #efb551;
+	--color-mustard-500: #eba325;
+	--color-mustard-600: #c98c1f;
+	--color-mustard-700: #a7751a;
+	--color-mustard-800: #855e15;
+	--color-mustard-900: #634710;
+
+	/* ---- SECONDARY: black (neutral accent) ---- */
+	--color-black-50: #f2f2f2;
+	--color-black-100: #dcdcdc;
+	--color-black-200: #b8b8b8;
+	--color-black-300: #8f8f8f;
+	--color-black-400: #666666;
+	--color-black-500: #404040;
+	--color-black-600: #2b2b2b;
+	--color-black-700: #1d1d1d;
+	--color-black-800: #121212;
+	--color-black-900: #090909;
+
+
 	--color-gray-50: #f5f6f7;
-	--color-gray-100: #e4e6e9;
-	--color-gray-200: #c9cdd3;
-	--color-gray-300: #a8aeb8;
-	--color-gray-400: #8a919d;
-	--color-gray-500: #6f7682;
-	--color-gray-600: #565d68;
-	--color-gray-700: #434a54;
-	--color-gray-800: #333a42;
-	--color-gray-900: #262b31;
+	--color-gray-100: #e6e8ea;
+	--color-gray-200: #cdd1d5;
+	--color-gray-300: #adb3ba;
+	--color-gray-400: #8f959e;
+	--color-gray-500: #727880;
+	--color-gray-600: #595f66;
+	--color-gray-700: #454a50;
+	--color-gray-800: #32363a;
+	--color-gray-900: #212428;
 
 	/* ---- Semantic colors ---- */
 	--color-bg: #ffffff;
-	--color-bg-alt: #f4f8f8;
+	--color-bg-alt: #f5f6f7;
 	--color-surface: #ffffff;
-	--color-text: #1b2940; /* navy-800 */
-	--color-text-muted: #55749e; /* navy-400 */
+	--color-text: #00393f; /* Dark Forest — for text only */
+	--color-text-muted: #508785; /* Jade */
 	--color-text-inverse: #ffffff;
-	--color-border: #c6d2e4; /* navy-100 */
-	--color-accent: var(--color-teal-500);
+	--color-border: #ccd7d9; /* Dark Forest 20% */
+	--color-accent: var(--color-teal-600);
 	--color-accent-strong: var(--color-teal-700);
 	--color-link: var(--color-teal-700);
 	--color-link-hover: var(--color-teal-500);
