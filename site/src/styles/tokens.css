@@ -11,6 +11,7 @@
 	--color-teal-500: #1a6a72;
 	--color-teal-600: #0a6170;
 	--color-teal-700: #005962;
+	--color-teal-750: #1a7d85; /* lighter Forest — buttons */
 	--color-teal-800: #00474e;
 	--color-teal-900: #00353b;
 
@@ -115,8 +116,8 @@
 	--color-bg: #ffffff;
 	--color-bg-alt: #f5f6f7;
 	--color-surface: #ffffff;
-	--color-text: #00393f; /* Dark Forest — for text only */
-	--color-text-muted: #508785; /* Jade */
+	--color-text: #000000; /* black — all body text */
+	--color-text-muted: #000000; /* black — all body text */
 	--color-text-inverse: #ffffff;
 	--color-border: #ccd7d9; /* Dark Forest 20% */
 	--color-accent: var(--color-teal-600);
@@ -125,7 +126,7 @@
 	--color-link-hover: var(--color-teal-500);
 
 	/* ---- Gradient (top bar) ---- */
-	--gradient-header: linear-gradient(90deg, var(--color-navy-900) 0%, var(--color-teal-800) 55%, var(--color-teal-600) 100%);
+	--gradient-header: var(--color-teal-700); /* solid Forest */
 
 	/* ---- Typography ---- */
 	--font-sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;

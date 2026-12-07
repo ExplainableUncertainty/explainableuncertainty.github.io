@@ -69,7 +69,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 ---
 
 <BaseLayout title={title} description={groupDef.description} currentPath={currentPath}>
-	<article class="categories">
+	<article class="categories" style={`--group-color:${groupDef.color}`}>
 		<header class="categories__header">
 			<h1>{title}</h1>
 			<p>
@@ -86,7 +86,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		</header>
 
 		<!-- Overview table: one row per dimension -->
-		<section class="categories__overview" id="overview">
+		<section class="categories__overview" id="overview" style={`--dim-color:${groupDef.color}`}>
 			<h2>Overview</h2>
 			<div class="overview__table-wrap">
 				<table class="overview__table">
@@ -569,6 +569,9 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	.categories__header {
 		margin-bottom: var(--space-6);
 	}
+	.categories__header h1 {
+		color: var(--group-color);
+	}
 	.categories__header p {
 		max-width: 60rem;
 		color: var(--color-text);
@@ -598,8 +601,8 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		vertical-align: top;
 	}
 	.overview__table thead th {
-		background: var(--color-navy-100);
-		color: var(--color-navy-800);
+		background: var(--dim-color); /* group color */
+		color: var(--color-text);
 		font-weight: 700;
 	}
 	.overview__table tbody tr:last-child td {
@@ -624,10 +627,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-2);
-		border: 1px solid var(--label-color);
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
-		background: var(--label-bg);
-		color: var(--label-color);
+		background: var(--color-teal-50);
+		color: var(--color-text);
 		font-size: var(--text-xs);
 		font-weight: 600;
 		white-space: nowrap;
@@ -668,7 +671,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	}
 	.dimension__desc {
 		margin: 0 0 var(--space-4);
-		color: var(--color-text-muted);
+		color: var(--color-text);
 		max-width: 60rem;
 	}
 	.dimension__values {
@@ -736,10 +739,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-3);
-		border: 1px solid var(--label-color);
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
-		background: var(--label-bg);
-		color: var(--label-color);
+		background: var(--color-teal-50);
+		color: var(--color-text);
 		font-size: var(--text-sm);
 		font-weight: 700;
 		white-space: nowrap;
@@ -758,7 +761,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		border-radius: var(--radius-sm);
 		cursor: pointer;
 		font-size: var(--text-sm);
-		color: var(--color-text-muted);
+		color: var(--color-text);
 		white-space: nowrap;
 	}
 	.value-block__toggle:hover {
@@ -855,10 +858,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-3);
-		border: 1px dashed var(--label-color, var(--color-border));
+		border: 1px dashed var(--color-teal-700);
 		border-radius: 999px;
 		background: var(--color-surface);
-		color: var(--label-color, var(--color-text));
+		color: var(--color-text);
 		font-size: var(--text-sm);
 		font-weight: 700;
 		white-space: nowrap;

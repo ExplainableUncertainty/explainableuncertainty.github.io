@@ -76,10 +76,10 @@ export interface GroupDef {
 
 /** The column groups and their colors. */
 export const GROUPS: GroupDef[] = [
-	{ id: 'general', label: 'General', color: 'var(--color-gray-600)', bg: 'var(--color-gray-100)' },
-	{ id: 'research_context', label: 'Research Context', color: 'var(--color-teal-700)', bg: 'var(--color-teal-100)' },
-	{ id: 'xuq_method', label: 'XUQ Method', color: 'var(--color-sage-700)', bg: 'var(--color-sage-100)' },
-	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-indigo-700)', bg: 'var(--color-indigo-100)' },
+	{ id: 'general', label: 'General', color: 'var(--color-teal-700)', bg: 'var(--color-teal-100)' },
+	{ id: 'research_context', label: 'Research Context', color: 'var(--color-indigo-700)', bg: 'var(--color-indigo-100)' },
+	{ id: 'xuq_method', label: 'XUQ Method', color: 'var(--color-orange-700)', bg: 'var(--color-orange-100)' },
+	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-sage-700)', bg: 'var(--color-sage-100)' },
 ];
 
 /** The three category tables shown in the paper explorer (general is always shown). */
@@ -178,14 +178,14 @@ export function getGroup(groupId: ColumnGroup): GroupDef {
 export function labelColor(groupId: ColumnGroup): string {
 	switch (groupId) {
 		case 'research_context':
-			return 'var(--color-teal-700)';
-		case 'xuq_method':
-			return 'var(--color-sage-700)';
-		case 'xuq_evaluation':
 			return 'var(--color-indigo-700)';
+		case 'xuq_method':
+			return 'var(--color-orange-700)';
+		case 'xuq_evaluation':
+			return 'var(--color-sage-700)';
 		case 'general':
 		default:
-			return 'var(--color-gray-600)';
+			return 'var(--color-teal-700)';
 	}
 }
 
@@ -193,13 +193,13 @@ export function labelColor(groupId: ColumnGroup): string {
 export function labelBg(groupId: ColumnGroup): string {
 	switch (groupId) {
 		case 'research_context':
-			return 'var(--color-teal-100)';
-		case 'xuq_method':
-			return 'var(--color-sage-100)';
-		case 'xuq_evaluation':
 			return 'var(--color-indigo-100)';
+		case 'xuq_method':
+			return 'var(--color-orange-100)';
+		case 'xuq_evaluation':
+			return 'var(--color-sage-100)';
 		case 'general':
 		default:
-			return 'var(--color-gray-100)';
+			return 'var(--color-teal-100)';
 	}
 }
