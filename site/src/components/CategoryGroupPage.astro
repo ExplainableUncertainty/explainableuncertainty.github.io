@@ -601,7 +601,8 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		vertical-align: top;
 	}
 	.overview__table thead th {
-		background: var(--dim-color); /* group color */
+		/* Group color at 40% transparency over white */
+		background: color-mix(in srgb, var(--dim-color) 40%, transparent);
 		color: var(--color-text);
 		font-weight: 700;
 	}
@@ -613,7 +614,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		font-weight: 600;
 	}
 	.overview__dim-link {
-		color: var(--dim-color);
+		color: var(--color-text);
 	}
 	.overview__dim-link:hover {
 		text-decoration: underline;

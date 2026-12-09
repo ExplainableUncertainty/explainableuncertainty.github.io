@@ -961,9 +961,10 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 	}
 	.tab {
 		padding: var(--space-2) var(--space-4);
-		border: 1px solid var(--color-teal-100);
+		border: 1px solid var(--tab-color);
 		border-radius: var(--radius-md);
-		background: var(--color-teal-100); /* light Forest — matches General header */
+		/* Group color at 40% transparency, like the overview table headers */
+		background: color-mix(in srgb, var(--tab-color) 40%, transparent);
 		color: var(--color-text);
 		font-size: var(--text-sm);
 		font-weight: 600;
@@ -971,12 +972,12 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 	}
 	.tab:hover {
-		border-color: var(--color-teal-700);
-		background: var(--color-teal-700);
+		border-color: var(--tab-color);
+		background: color-mix(in srgb, var(--tab-color) 60%, transparent);
 	}
 	.tab--active {
-		background: var(--color-teal-100);
-		border-color: var(--color-teal-700);
+		background: color-mix(in srgb, var(--tab-color) 60%, transparent);
+		border-color: var(--tab-color);
 		color: var(--color-text);
 	}
 
@@ -1279,23 +1280,23 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		opacity: 0;
 	}
 
-	/* Group header colors: each group's own hue, black text */
+	/* Group header colors: each group's own hue at 40% transparency, black text */
 	.th--general {
-		background: var(--color-teal-100);
+		background: color-mix(in srgb, var(--color-teal-700) 40%, transparent);
 		color: var(--color-text);
 	}
 	.th--research_context {
-			background: var(--color-indigo-700);
-			color: var(--color-text);
-		}
-		.th--xuq_method {
-			background: var(--color-orange-700);
-			color: var(--color-text);
-		}
-		.th--xuq_evaluation {
-			background: var(--color-sage-700);
-			color: var(--color-text);
-		}
+		background: color-mix(in srgb, var(--color-indigo-700) 40%, transparent);
+		color: var(--color-text);
+	}
+	.th--xuq_method {
+		background: color-mix(in srgb, var(--color-orange-700) 40%, transparent);
+		color: var(--color-text);
+	}
+	.th--xuq_evaluation {
+		background: color-mix(in srgb, var(--color-sage-700) 40%, transparent);
+		color: var(--color-text);
+	}
 
 		.th__label {
 		margin-right: var(--space-1);
