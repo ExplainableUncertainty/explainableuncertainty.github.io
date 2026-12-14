@@ -44,8 +44,9 @@ const pageTitle = title === 'XUQ Explorer' ? title : `${title} · XUQ Explorer`;
 				<slot />
 			</main>
 
-			<!-- Bottom bar: legal links + copyright (not in the side menu). -->
-			<footer class="bottom-bar">
+			<!-- Bottom bar: legal links + copyright (not in the side menu).
+			     Slides in only when the page is scrolled to the bottom. -->
+			<footer class="bottom-bar" data-bottom-bar>
 				<div class="bottom-bar__inner">
 					<nav class="bottom-bar__links" aria-label="Legal">
 						<a class="bottom-bar__link" href="/legal-notice">Legal Notice</a>
@@ -99,13 +100,27 @@ const pageTitle = title === 'XUQ Explorer' ? title : `${title} · XUQ Explorer`;
 			document.addEventListener('keydown', (e) => {
 				if (e.key === 'Escape' && !mq.matches) setOpen(false);
 			});
+
+			// Bottom bar: slide in only when the page is scrolled to the bottom.
+			const bottomBar = document.querySelector<HTMLElement>('[data-bottom-bar]');
+			function updateBottomBar() {
+				if (!bottomBar) return;
+				// "At the bottom" = within 40px of the end of the document.
+				const atBottom =
+					window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+				bottomBar.classList.toggle('bottom-bar--visible', atBottom);
+			}
+			updateBottomBar();
+			window.addEventListener('scroll', updateBottomBar, { passive: true });
+			window.addEventListener('resize', updateBottomBar);
 		</script>
 	</body>
 </html>
 
 <style>
 	/* Bottom bar: same Forest as the top bar, fixed so it goes over the sidebar.
-	   Contains the legal links and the copyright line. */
+	   Contains the legal links and the copyright line. Hidden by default; slides
+	   in only when the page is scrolled to the bottom (see the script below). */
 	.bottom-bar {
 		position: fixed;
 		left: 0;
@@ -114,6 +129,11 @@ const pageTitle = title === 'XUQ Explorer' ? title : `${title} · XUQ Explorer`;
 		z-index: 45; /* above the sidebar (40), below the top bar (50) */
 		background: var(--gradient-header); /* same as the top bar */
 		padding: var(--space-3) var(--space-4);
+		transform: translateY(100%);
+		transition: transform var(--transition-base);
+	}
+	.bottom-bar--visible {
+		transform: translateY(0);
 	}
 	.bottom-bar__inner {
 		display: flex;
