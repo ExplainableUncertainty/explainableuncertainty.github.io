@@ -1253,7 +1253,9 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		text-align: left;
 		vertical-align: top;
 	}
-	/* Sticky header: column meanings stay visible while scrolling 53 rows. */
+	/* Sticky header: column meanings stay visible while scrolling 53 rows.
+	   The background layers an opaque surface UNDER the translucent group color
+	   so scrolled row text cannot show through the 40% wash. */
 	.explorer__table thead th {
 		position: sticky;
 		top: 0;
@@ -1261,6 +1263,8 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		font-weight: 700;
 		white-space: nowrap;
 		box-shadow: 0 1px 0 var(--color-border);
+		background-image: linear-gradient(var(--th-bg, transparent), var(--th-bg, transparent));
+		background-color: var(--color-surface);
 	}
 	/* Alternating row colors + hover highlight */
 	.explorer__table tbody tr:nth-child(even) {
@@ -1280,21 +1284,24 @@ const TABLE_LABELS: Record<ColumnGroup, string> = {
 		opacity: 0;
 	}
 
-	/* Group header colors: each group's own hue at 40% transparency, black text */
+	/* Group header colors: each group's own hue at 40% transparency, black text.
+	   The color is passed via --th-bg; the shared thead th rule layers it over
+	   an opaque surface so scrolled rows don't show through. */
 	.th--general {
-		background: color-mix(in srgb, var(--color-teal-700) 40%, transparent);
+		--th-bg: color-mix(in srgb, var(--color-teal-700) 40%, transparent);
 		color: var(--color-text);
 	}
 	.th--research_context {
-		background: color-mix(in srgb, var(--color-indigo-700) 40%, transparent);
+		--th-bg: color-mix(in srgb, var(--color-indigo-700) 40%, transparent);
 		color: var(--color-text);
 	}
 	.th--xuq_method {
-		background: color-mix(in srgb, var(--color-orange-700) 40%, transparent);
+		--th-bg: color-mix(in srgb, var(--color-orange-700) 40%, transparent);
 		color: var(--color-text);
 	}
 	.th--xuq_evaluation {
-				background: color-mix(in srgb, var(--color-mauve-700) 40%, transparent);
+		--th-bg: color-mix(in srgb, var(--color-mauve-700) 40%, transparent);
+		color: var(--color-text);
 	}
 
 		.th__label {
