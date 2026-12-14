@@ -1,0 +1,49 @@
+---
+// privacy-policy.astro — Privacy Policy page.
+// Linked only from the bottom bar (not in the side menu).
+// The placeholder text below is meant to be replaced with the real content.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+	title="Privacy Policy"
+	description="Privacy policy for the XUQ Explorer website."
+	currentPath="/privacy-policy"
+>
+	<article class="legal">
+		<header class="legal__header">
+			<h1>Privacy Policy</h1>
+		</header>
+
+		<section class="legal__box">
+			<p>
+				For information about how personal data is processed and protected, please refer to the official
+				privacy policy.
+			</p>
+		</section>
+	</article>
+</BaseLayout>
+
+<style>
+	.legal {
+		max-width: 48rem;
+		margin: 0 auto;
+	}
+	.legal__header h1 {
+		text-align: center;
+		color: var(--color-text);
+	}
+	.legal__box {
+		padding: var(--space-6);
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-md);
+		background: var(--color-surface);
+	}
+	.legal__box h2 {
+		font-size: var(--text-lg);
+		color: var(--color-text);
+	}
+	.legal__box p {
+		color: var(--color-text);
+	}
+</style>

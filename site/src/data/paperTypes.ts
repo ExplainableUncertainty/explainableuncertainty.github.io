@@ -79,7 +79,7 @@ export const GROUPS: GroupDef[] = [
 	{ id: 'general', label: 'General', color: 'var(--color-teal-700)', bg: 'var(--color-teal-100)' },
 	{ id: 'research_context', label: 'Research Context', color: 'var(--color-indigo-700)', bg: 'var(--color-indigo-100)' },
 	{ id: 'xuq_method', label: 'XUQ Method', color: 'var(--color-orange-700)', bg: 'var(--color-orange-100)' },
-	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-sage-700)', bg: 'var(--color-sage-100)' },
+	{ id: 'xuq_evaluation', label: 'XUQ Evaluation', color: 'var(--color-mauve-700)', bg: 'var(--color-mauve-100)' },
 ];
 
 /** The three category tables shown in the paper explorer (general is always shown). */
@@ -131,8 +131,8 @@ export const COLUMNS: ColumnDef[] = [
 	{ key: 'attribution_detail', label: 'Attribution Detail', group: 'xuq_method', path: 'xuq_method.attribution_detail', isList: true, mergedInto: 'explanation_output_type' },
 
 	// ---- XUQ Evaluation ----
-	{ key: 'evaluated', label: 'Evaluation conducted?', group: 'xuq_evaluation', path: 'xuq_evaluation.evaluated', isList: true },
-	{ key: 'uncertainty_calibrated', label: 'Uncertainty Calibrated', group: 'xuq_evaluation', path: 'xuq_evaluation.uncertainty_calibrated', isList: true },
+    { key: 'uncertainty_calibrated', label: 'Uncertainty calibrated?', group: 'xuq_evaluation', path: 'xuq_evaluation.uncertainty_calibrated', isList: true },
+    { key: 'evaluated', label: 'Evaluation conducted?', group: 'xuq_evaluation', path: 'xuq_evaluation.evaluated', isList: true },
 	{ key: 'evaluation_type', label: 'Evaluation Type', group: 'xuq_evaluation', path: 'xuq_evaluation.evaluation_type', isList: true },
 	{ key: 'co12', label: 'Co-12 Properties', group: 'xuq_evaluation', path: 'xuq_evaluation.co12', isList: true },
 	{ key: 'benchmarked', label: 'Benchmarked', group: 'xuq_evaluation', path: 'xuq_evaluation.benchmarked', isList: true },
@@ -182,7 +182,7 @@ export function labelColor(groupId: ColumnGroup): string {
 		case 'xuq_method':
 			return 'var(--color-orange-700)';
 		case 'xuq_evaluation':
-			return 'var(--color-sage-700)';
+			return 'var(--color-mauve-700)';
 		case 'general':
 		default:
 			return 'var(--color-teal-700)';
@@ -197,7 +197,7 @@ export function labelBg(groupId: ColumnGroup): string {
 		case 'xuq_method':
 			return 'var(--color-orange-100)';
 		case 'xuq_evaluation':
-			return 'var(--color-sage-100)';
+			return 'var(--color-mauve-100)';
 		case 'general':
 		default:
 			return 'var(--color-teal-100)';

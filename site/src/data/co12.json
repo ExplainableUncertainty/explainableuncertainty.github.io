@@ -69,8 +69,8 @@
       "id": "user",
       "label": "User",
       "description": "Properties that describe how the explanation relates to the user and their needs.",
-      "color": "var(--color-sage-700)",
-      "bg": "var(--color-sage-100)",
+      "color": "var(--color-mauve-700)",
+      "bg": "var(--color-mauve-100)",
       "values": [
         {
           "value": "Context",

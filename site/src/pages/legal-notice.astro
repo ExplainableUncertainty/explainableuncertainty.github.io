@@ -1,0 +1,72 @@
+---
+// legal-notice.astro — Legal Notice / Impressum page.
+// Linked only from the bottom bar (not in the side menu).
+// The placeholder text below is meant to be replaced with the real content.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+	title="Legal Notice"
+	description="Legal notice and provider identification for the XUQ Explorer website."
+	currentPath="/legal-notice"
+>
+	<article class="legal">
+		<header class="legal__header">
+			<h1>Legal Notice / Impressum</h1>
+		</header>
+
+		<section class="legal__box">
+			<p>
+				For all legal information (provider identification, liability, copyright, data protection), please
+				refer to the sections below.
+			</p>
+			<p class="legal__heading">
+				<strong>Content Responsibility for this Subdomain</strong> (according to § 18 MStV)
+			</p>
+			<p>
+                Emily Schiller<br />
+                AI Researcher<br />
+                XITASO GmbH, Augsburg, Germany<br />
+                Email: emily.schiller@xitaso.com
+            </p>
+			<h2>Disclaimer</h2>
+			<p>
+				This website is an interactive companion to the systematic literature review “Explainable Uncertainty Quantification: A Systematic Literature Review, Definition, and Future Directions” by Emily Schiller, Marco Zullich, Matthias Anwander, Jan-Philipp Steghöfer, and Luca Longo (currently under review). While we created the content with care, it serves as an visualisation tool. The original paper is regarded as the authoritative source.
+			</p>
+		</section>
+	</article>
+</BaseLayout>
+
+<style>
+	.legal {
+		max-width: 48rem;
+		margin: 0 auto;
+	}
+	.legal__header h1 {
+		text-align: center;
+		color: var(--color-text);
+	}
+	.legal__box {
+		padding: var(--space-6);
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-md);
+		background: var(--color-surface);
+	}
+	.legal__box h2 {
+		font-size: var(--text-lg);
+		color: var(--color-text);
+	}
+	/* Section heading with a bold main part and a normal-weight parenthetical. */
+	.legal__heading {
+		font-size: var(--text-lg);
+		font-weight: 400;
+		color: var(--color-text);
+		margin: 0 0 var(--space-2);
+	}
+	.legal__heading strong {
+		font-weight: 700;
+	}
+	.legal__box p {
+		color: var(--color-text);
+	}
+</style>

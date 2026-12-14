@@ -582,6 +582,9 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		margin-bottom: var(--space-4);
 		scroll-margin-top: calc(var(--header-height) + var(--space-4));
 	}
+	.categories__overview h2 {
+		color: var(--group-color);
+	}
 	.overview__table-wrap {
 		overflow-x: auto;
 		border: 1px solid var(--color-border);
@@ -639,11 +642,11 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	.overview__label:hover {
 		filter: brightness(0.95);
 	}
-	/* Subcategory chips in the overview: dashed outline, no arrow marker. */
+	/* Subcategory chips in the overview: solid outline, no arrow marker. */
 	.overview__label--sub {
 		padding-left: 0.35em;
 		font-weight: 500;
-		border-style: dashed;
+		border-style: solid;
 		background: transparent;
 	}
 
@@ -829,7 +832,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		flex-direction: column;
 		gap: var(--space-2);
 		padding: var(--space-3) var(--space-4) var(--space-4) calc(var(--space-4) + 1.25rem);
-		border-top: 1px dashed var(--color-border);
+		border-top: 1px solid var(--color-border);
 		background: var(--color-bg-alt);
 	}
 	/* display:flex would override the UA's [hidden] rule, so restate it. */
@@ -859,7 +862,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-3);
-		border: 1px dashed var(--color-teal-700);
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
 		background: var(--color-surface);
 		color: var(--color-text);

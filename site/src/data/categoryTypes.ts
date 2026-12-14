@@ -63,8 +63,8 @@ export const CATEGORY_GROUPS: CategoryGroup[] = [
 		label: 'XUQ Evaluation',
 		description:
 			'Browse how the reviewed studies evaluated their explanations of uncertainty. This covers whether the explanations were evaluated in the first place, the type of evaluation performed (functionally-grounded, human-grounded, application-grounded, or anecdotal evidence), the Co-12 properties [1] addressed, and whether the applied XUQ method was benchmarked against other methods',
-		color: 'var(--color-sage-700)',
-		bg: 'var(--color-sage-100)',
+		color: 'var(--color-mauve-700)',
+		bg: 'var(--color-mauve-100)',
 	},
 ];
 

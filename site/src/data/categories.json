@@ -464,26 +464,8 @@
       ]
     },
     {
-      "id": "evaluated",
-      "label": "Evaluation conducted?",
-      "group": "xuq_evaluation",
-      "description": "Describes whether the explanations of uncertainty were evaluated in some form.",
-      "values": [
-        {
-          "value": "Yes",
-          "summary": "The explanations were evaluated in some form.",
-          "label": "Yes"
-        },
-        {
-          "value": "No",
-          "summary": "The explanations were not evaluated.",
-          "label": "No"
-        }
-      ]
-    },
-    {
       "id": "uncertainty_calibrated",
-      "label": "Uncertainty Calibrated",
+      "label": "Uncertainty calibrated?",
       "group": "xuq_evaluation",
       "description": "Describes whether the uncertainty estimate itself is calibrated.",
       "values": [
@@ -501,6 +483,24 @@
           "value": "Unspecified",
           "summary": "Calibration is not specified.",
           "label": "Unspecified"
+        }
+      ]
+    },
+    {
+      "id": "evaluated",
+      "label": "Evaluation conducted?",
+      "group": "xuq_evaluation",
+      "description": "Describes whether the explanations of uncertainty were evaluated in some form.",
+      "values": [
+        {
+          "value": "Yes",
+          "summary": "The explanations were evaluated in some form.",
+          "label": "Yes"
+        },
+        {
+          "value": "No",
+          "summary": "The explanations were not evaluated.",
+          "label": "No"
         }
       ]
     },

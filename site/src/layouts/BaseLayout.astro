@@ -44,11 +44,16 @@ const pageTitle = title === 'XUQ Explorer' ? title : `${title} · XUQ Explorer`;
 				<slot />
 			</main>
 
-			<footer class="site-footer">
-				<div class="container">
-					<p class="site-footer__legal">
+			<!-- Bottom bar: legal links + copyright (not in the side menu). -->
+			<footer class="bottom-bar">
+				<div class="bottom-bar__inner">
+					<nav class="bottom-bar__links" aria-label="Legal">
+						<a class="bottom-bar__link" href="/legal-notice">Legal Notice</a>
+						<a class="bottom-bar__link" href="/privacy-policy">Privacy Policy</a>
+					</nav>
+					<p class="bottom-bar__copyright">
 						© {new Date().getFullYear()}. Companion site to the paper “Explainable Uncertainty
-						Quantification: A Systematic Literature Review, Novel Definition, and Future Directions”.
+						Quantification: A Systematic Literature Review, Definition, and Future Directions”.
 						For academic use.
 					</p>
 				</div>
@@ -99,15 +104,44 @@ const pageTitle = title === 'XUQ Explorer' ? title : `${title} · XUQ Explorer`;
 </html>
 
 <style>
-	.site-footer {
-		border-top: 1px solid var(--color-border);
-		background: var(--color-bg-alt);
-		padding: var(--space-6) var(--space-4);
+	/* Bottom bar: same Forest as the top bar, fixed so it goes over the sidebar.
+	   Contains the legal links and the copyright line. */
+	.bottom-bar {
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 45; /* above the sidebar (40), below the top bar (50) */
+		background: var(--gradient-header); /* same as the top bar */
+		padding: var(--space-3) var(--space-4);
 	}
-	.site-footer__legal {
-		margin: 0;
+	.bottom-bar__inner {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: var(--space-1);
+	}
+	.bottom-bar__links {
+		display: flex;
+		justify-content: center;
+		gap: var(--space-6);
+		flex-wrap: wrap;
+	}
+	.bottom-bar__link {
+		color: var(--color-text-inverse);
 		font-size: var(--text-sm);
-		color: var(--color-text-muted);
+		font-weight: 600;
+		text-decoration: none;
+		transition: color var(--transition-fast);
+	}
+	.bottom-bar__link:hover {
+		color: var(--color-teal-200);
+		text-decoration: underline;
+	}
+	.bottom-bar__copyright {
+		margin: 0;
+		font-size: var(--text-xs);
+		color: var(--color-text-inverse);
 		text-align: center;
 	}
 

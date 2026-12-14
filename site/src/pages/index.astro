@@ -16,7 +16,7 @@ const paperCount = papers.length;
 	<article class="landing">
 		<!-- Paper title -->
 		<header class="landing__header">
-			<p class="landing__kicker">A Systematic Literature Review, Novel Definition, and Future Directions</p>
+			<p class="landing__kicker">A Systematic Literature Review, Definition, and Future Directions</p>
 			<h1 class="landing__title">
 				Explainable Uncertainty Quantification
 			</h1>
@@ -42,11 +42,12 @@ const paperCount = papers.length;
 
 		<!-- Figure 1 -->
 		<section class="landing__section" id="figure">
-			<!-- Static scheme image (public/overview_XUQ.svg). The interactive scheme can be
-			     restored by uncommenting the import above and the component below. -->
+			<!-- Static scheme figure (public/Overview_figure_XUQ.png, rendered from
+			     Overview_figure_XUQ.pdf). To switch to the PDF version, replace the
+			     <img> below with the <object> block documented in the git history. -->
 			<figure class="landing__scheme">
 				<img
-					src="/overview_XUQ.svg"
+					src="/Overview_figure_XUQ.png"
 					alt="Overview of XUQ: definition, motivation with stakeholders (clinician, patient, AI researcher), current state, and research gaps and future directions across scope, methods, and evaluation"
 				/>
 				<figcaption class="landing__scheme-caption">
@@ -180,7 +181,7 @@ const paperCount = papers.length;
 		border: 1px solid var(--color-border);
 	}
 
-	/* Static scheme image — displayed bare (no frame/box behind it). */
+	/* Static scheme figure — displayed bare (no frame/box behind it). */
 	.landing__scheme {
 		margin: 0;
 	}
@@ -188,6 +189,18 @@ const paperCount = papers.length;
 		display: block;
 		width: 100%;
 		height: auto;
+	}
+	/* PDF figure: embedded viewer sized to the figure's aspect ratio (929.76×493.2 pt). */
+	.landing__scheme object {
+		display: block;
+		width: 100%;
+		aspect-ratio: 929.76 / 493.2;
+		border: none;
+	}
+	.landing__scheme-fallback {
+		margin: 0;
+		padding: var(--space-5);
+		color: var(--color-text);
 	}
 	.landing__scheme-caption {
 		margin-top: var(--space-3);
