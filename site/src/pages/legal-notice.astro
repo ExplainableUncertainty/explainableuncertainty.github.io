@@ -12,26 +12,98 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 >
 	<article class="legal">
 		<header class="legal__header">
-			<h1>Legal Notice / Impressum</h1>
+			<h1>Imprint</h1>
 		</header>
 
 		<section class="legal__box">
+			<h2>XITASO GmbH</h2>
 			<p>
-				For all legal information (provider identification, liability, copyright, data protection), please
-				refer to the sections below.
-			</p>
-			<p class="legal__heading">
-				<strong>Content Responsibility for this Subdomain</strong> (according to § 18 MStV)
+				Alois-Senefelder-Allee 1<br />
+				D-86153 Augsburg
 			</p>
 			<p>
-                Emily Schiller<br />
-                AI Researcher<br />
-                XITASO GmbH, Augsburg, Germany<br />
-                Email: emily.schiller@xitaso.com
-            </p>
+				+49 821 885 882 – 0<br />
+				<a href="mailto:info@xitaso.com">info@xitaso.com</a><br />
+				<a href="https://xitaso.com/" target="_blank" rel="noopener noreferrer">www.xitaso.com</a>
+			</p>
+
+			<h2>Management</h2>
+			<p>
+				Ulrich Huggenberger<br />
+				Martin Huggenberger<br />
+				Dr. Michael Schackert<br />
+				Dr. Andreas Angerer
+			</p>
+
+			<h2>Further Particulars</h2>
+			<p>
+				Registered Legal Form: GmbH<br />
+				(Limited Liability Company)<br />
+				Company Headquarters &amp; Registration Court: Augsburg, HRB 26702<br />
+				VAT-ID: DE 280851194
+			</p>
+			<p>
+				Responsible in the sense of section 55 para. 2 of the Interstate Broadcasting Treaty is: Mr. Ulrich
+				Huggenberger, Alois-Senefelder-Allee 1, 86153 Augsburg
+			</p>
+
+			<h2>Copyright © 2009 – 2026</h2>
+			<p>
+				All written contributions and images published on this website are protected by copyright. Any form
+				of utilization not permitted under relevant copyright laws shall require the prior written consent
+				of XITASO GmbH. This shall in particular apply to reproductions, adaptations, display, rental,
+				loaning, broadcasting, translation, storing, processing or reproduction of contents in data bases
+				or on other electronic media and systems. Photocopies and downloads from websites may only be made
+				for personal and private, but not for commercial use. XITASO GmbH as copyright owner reserves the
+				right to change, update, amend and improve the website or individual contents at any time without
+				prior notice.
+			</p>
+
+			<h2>Information on Dispute Resolution</h2>
+			<p>
+				Note according to § 36 VSBG for settlement of disputes according to VSBG: XITASO is not obliged to
+				and does not participate in the dispute settlement procedure according to VSBG.
+			</p>
+
+			<h2>Miscellaneous</h2>
+			<p>The entire disclaimer also applies to the subsequent social media pages:</p>
+			<p>
+				<a href="http://www.xing.com/companies/xitasogmbh" target="_blank" rel="noopener noreferrer"
+					>www.xing.com/companies/xitasogmbh</a
+				>
+			</p>
+			<p>
+				<a href="http://www.linkedin.com/company/xitasogmbh" target="_blank" rel="noopener noreferrer"
+					>www.linkedin.com/company/xitasogmbh</a
+				>
+			</p>
+			<p>
+				<a href="https://www.youtube.com/@xitaso" target="_blank" rel="noopener noreferrer"
+					>www.youtube.com/@xitaso</a
+				>
+			</p>
+
+			<h2>Pictures</h2>
+			<p>© XITASO GmbH</p>
+
+			<h2>Content Responsibility for this Subdomain</h2>
+			<p>(according to § 18 MStV)</p>
+			<p>
+				Emily Schiller<br />
+				AI Researcher<br />
+				XITASO GmbH<br />
+				Alois-Senefelder-Allee 1<br />
+				D-86153 Augsburg<br />
+				Email: <a href="mailto:emily.schiller@xitaso.com">emily.schiller@xitaso.com</a>
+			</p>
+
 			<h2>Disclaimer</h2>
 			<p>
-				This website is an interactive companion to the systematic literature review “Explainable Uncertainty Quantification: A Systematic Literature Review, Definition, and Future Directions” by Emily Schiller, Marco Zullich, Matthias Anwander, Jan-Philipp Steghöfer, and Luca Longo (currently under review). While we created the content with care, it serves as an visualisation tool. The original paper is regarded as the authoritative source.
+				This website is an interactive companion to the systematic literature review “Explainable
+				Uncertainty Quantification: A Systematic Literature Review, Definition, and Future Directions” by
+				Emily Schiller, Marco Zullich, Matthias Anwander, Jan-Philipp Steghöfer, and Luca Longo (currently
+				under review). While we created the content with care, it serves as a visualisation tool. The
+				original paper is regarded as the authoritative source.
 			</p>
 		</section>
 	</article>
@@ -55,18 +127,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 	.legal__box h2 {
 		font-size: var(--text-lg);
 		color: var(--color-text);
-	}
-	/* Section heading with a bold main part and a normal-weight parenthetical. */
-	.legal__heading {
-		font-size: var(--text-lg);
-		font-weight: 400;
-		color: var(--color-text);
-		margin: 0 0 var(--space-2);
-	}
-	.legal__heading strong {
-		font-weight: 700;
+		margin-top: var(--space-5);
 	}
 	.legal__box p {
 		color: var(--color-text);
+	}
+	.legal__box a {
+		color: var(--color-link);
+	}
+	.legal__box a:hover {
+		color: var(--color-link-hover);
 	}
 </style>
