@@ -11,7 +11,7 @@ import type { Paper } from '../data/paperTypes';
 import type { ColumnGroup } from '../data/paperTypes';
 
 interface Props {
-	/** The group to display (ml_task | xuq_method | xuq_evaluation). */
+	/** The group to display (research_context | xuq_method | xuq_evaluation). */
 	group: ColumnGroup;
 	/** Page title. */
 	title: string;
@@ -69,12 +69,12 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 ---
 
 <BaseLayout title={title} description={groupDef.description} currentPath={currentPath}>
-	<article class="categories">
+	<article class="categories" style={`--group-color:${groupDef.color}`}>
 		<header class="categories__header">
 			<h1>{title}</h1>
 			<p>
 				{
-					group === 'ml_task' ? (
+					group === 'research_context' ? (
 						<>The general properties of the research context of the reviewed studies. This covers whether a study is method- or application-oriented, the application domain it targets, the data modality and ML task it addresses, and the intended target audience of the explanations.</>
 					) : group === 'xuq_evaluation' ? (
 						<>Browse how the reviewed studies evaluated their explanations of uncertainty. This covers whether the explanations were evaluated in the first place, the type of evaluation performed (functionally-grounded, human-grounded, application-grounded, or anecdotal evidence), the Co-12 properties{' '}<a class="ref-link" href="#references">[2]</a> addressed, and whether the applied XUQ method was benchmarked against other methods</>
@@ -86,7 +86,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		</header>
 
 		<!-- Overview table: one row per dimension -->
-		<section class="categories__overview" id="overview">
+		<section class="categories__overview" id="overview" style={`--dim-color:${groupDef.color}`}>
 			<h2>Overview</h2>
 			<div class="overview__table-wrap">
 				<table class="overview__table">
@@ -355,7 +355,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 
 	/** Category page path for a column group (cross-links to the taxonomy). */
 	const GROUP_PAGE: Record<string, string> = {
-		ml_task: '/research-context',
+		research_context: '/research-context',
 		xuq_method: '/xuq-methods',
 		xuq_evaluation: '/xuq-evaluation',
 	};
@@ -569,6 +569,9 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	.categories__header {
 		margin-bottom: var(--space-6);
 	}
+	.categories__header h1 {
+		color: var(--group-color);
+	}
 	.categories__header p {
 		max-width: 60rem;
 		color: var(--color-text);
@@ -578,6 +581,9 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	.categories__overview {
 		margin-bottom: var(--space-4);
 		scroll-margin-top: calc(var(--header-height) + var(--space-4));
+	}
+	.categories__overview h2 {
+		color: var(--group-color);
 	}
 	.overview__table-wrap {
 		overflow-x: auto;
@@ -598,8 +604,9 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		vertical-align: top;
 	}
 	.overview__table thead th {
-		background: var(--color-navy-100);
-		color: var(--color-navy-800);
+		/* Group color at 40% transparency over white */
+		background: color-mix(in srgb, var(--dim-color) 40%, transparent);
+		color: var(--color-text);
 		font-weight: 700;
 	}
 	.overview__table tbody tr:last-child td {
@@ -610,7 +617,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		font-weight: 600;
 	}
 	.overview__dim-link {
-		color: var(--dim-color);
+		color: var(--color-text);
 	}
 	.overview__dim-link:hover {
 		text-decoration: underline;
@@ -624,10 +631,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-2);
-		border: 1px solid var(--label-color);
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
-		background: var(--label-bg);
-		color: var(--label-color);
+		background: var(--color-teal-50);
+		color: var(--color-text);
 		font-size: var(--text-xs);
 		font-weight: 600;
 		white-space: nowrap;
@@ -635,11 +642,11 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	.overview__label:hover {
 		filter: brightness(0.95);
 	}
-	/* Subcategory chips in the overview: dashed outline, no arrow marker. */
+	/* Subcategory chips in the overview: solid outline, no arrow marker. */
 	.overview__label--sub {
 		padding-left: 0.35em;
 		font-weight: 500;
-		border-style: dashed;
+		border-style: solid;
 		background: transparent;
 	}
 
@@ -668,7 +675,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 	}
 	.dimension__desc {
 		margin: 0 0 var(--space-4);
-		color: var(--color-text-muted);
+		color: var(--color-text);
 		max-width: 60rem;
 	}
 	.dimension__values {
@@ -736,10 +743,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-3);
-		border: 1px solid var(--label-color);
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
-		background: var(--label-bg);
-		color: var(--label-color);
+		background: var(--color-teal-50);
+		color: var(--color-text);
 		font-size: var(--text-sm);
 		font-weight: 700;
 		white-space: nowrap;
@@ -758,7 +765,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		border-radius: var(--radius-sm);
 		cursor: pointer;
 		font-size: var(--text-sm);
-		color: var(--color-text-muted);
+		color: var(--color-text);
 		white-space: nowrap;
 	}
 	.value-block__toggle:hover {
@@ -825,7 +832,7 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		flex-direction: column;
 		gap: var(--space-2);
 		padding: var(--space-3) var(--space-4) var(--space-4) calc(var(--space-4) + 1.25rem);
-		border-top: 1px dashed var(--color-border);
+		border-top: 1px solid var(--color-border);
 		background: var(--color-bg-alt);
 	}
 	/* display:flex would override the UA's [hidden] rule, so restate it. */
@@ -855,10 +862,10 @@ function orderedSubs(dim: CategoryDimension, parentValue: string): CategoryValue
 		display: inline-flex;
 		align-items: center;
 		padding: 2px var(--space-3);
-		border: 1px dashed var(--label-color, var(--color-border));
+		border: 1px solid var(--color-teal-700);
 		border-radius: 999px;
 		background: var(--color-surface);
-		color: var(--label-color, var(--color-text));
+		color: var(--color-text);
 		font-size: var(--text-sm);
 		font-weight: 700;
 		white-space: nowrap;

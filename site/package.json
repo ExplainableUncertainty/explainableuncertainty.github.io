@@ -2,7 +2,7 @@
   "name": "explainable-uncertainty-quantification",
   "type": "module",
   "version": "0.1.0",
-  "description": "Companion site for the paper \"Explainable Uncertainty Quantification: A Systematic Literature Review, Novel Definition, and Future Directions\"",
+  "description": "Companion site for the paper \"Explainable Uncertainty Quantification: A Systematic Literature Review, Definition, and Future Directions\"",
   "engines": {
     "node": ">=22.23.4"
   },

@@ -16,7 +16,7 @@ const paperCount = papers.length;
 	<article class="landing">
 		<!-- Paper title -->
 		<header class="landing__header">
-			<p class="landing__kicker">A Systematic Literature Review, Novel Definition, and Future Directions</p>
+			<p class="landing__kicker">A Systematic Literature Review, Definition, and Future Directions</p>
 			<h1 class="landing__title">
 				Explainable Uncertainty Quantification
 			</h1>
@@ -27,8 +27,9 @@ const paperCount = papers.length;
 			<h2>What is Explainable Uncertainty Quantification?</h2>
 			<blockquote class="landing__definition">
 				<p>
-					<strong>Explainable Uncertainty Quantification (XUQ)</strong> contains all the mechanisms that make an
-					estimate of uncertainty of AI-based models more understandable to humans.
+					<strong>Explainable Uncertainty Quantification (XUQ)</strong> comprises all mechanisms that support
+					humans in understanding why uncertainty estimates of machine learning models take particular
+					quantities.
 				</p>
 			</blockquote>
 			<p>
@@ -41,11 +42,12 @@ const paperCount = papers.length;
 
 		<!-- Figure 1 -->
 		<section class="landing__section" id="figure">
-			<!-- Static scheme image (public/scheme.png). The interactive scheme can be
-			     restored by uncommenting the import above and the component below. -->
+			<!-- Static scheme figure (public/Overview_figure_XUQ.png, rendered from
+			     Overview_figure_XUQ.pdf). To switch to the PDF version, replace the
+			     <img> below with the <object> block documented in the git history. -->
 			<figure class="landing__scheme">
 				<img
-					src="/XUQ_Overview.svg"
+					src="/Overview_figure_XUQ.png"
 					alt="Overview of XUQ: definition, motivation with stakeholders (clinician, patient, AI researcher), current state, and research gaps and future directions across scope, methods, and evaluation"
 				/>
 				<figcaption class="landing__scheme-caption">
@@ -144,14 +146,14 @@ const paperCount = papers.length;
 		font-weight: 600;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--color-teal-600);
+		color: var(--color-text);
 	}
 
 	.landing__title {
 		margin: 0 0 var(--space-3);
 		font-size: var(--text-5xl);
 		line-height: 1.1;
-		color: var(--color-navy-800);
+		color: var(--color-text);
 	}
 
 	.landing__section {
@@ -166,7 +168,7 @@ const paperCount = papers.length;
 		background: var(--color-teal-50);
 		font-size: var(--text-xl);
 		line-height: 1.5;
-		color: var(--color-navy-800);
+		color: var(--color-text);
 	}
 	.landing__definition p {
 		margin: 0;
@@ -179,7 +181,7 @@ const paperCount = papers.length;
 		border: 1px solid var(--color-border);
 	}
 
-	/* Static scheme image — displayed bare (no frame/box behind it). */
+	/* Static scheme figure — displayed bare (no frame/box behind it). */
 	.landing__scheme {
 		margin: 0;
 	}
@@ -187,6 +189,18 @@ const paperCount = papers.length;
 		display: block;
 		width: 100%;
 		height: auto;
+	}
+	/* PDF figure: embedded viewer sized to the figure's aspect ratio (929.76×493.2 pt). */
+	.landing__scheme object {
+		display: block;
+		width: 100%;
+		aspect-ratio: 929.76 / 493.2;
+		border: none;
+	}
+	.landing__scheme-fallback {
+		margin: 0;
+		padding: var(--space-5);
+		color: var(--color-text);
 	}
 	.landing__scheme-caption {
 		margin-top: var(--space-3);
@@ -266,20 +280,20 @@ const paperCount = papers.length;
 	}
 
 	.btn--primary {
-		background: var(--gradient-header);
-		color: var(--color-text-inverse);
+		background: var(--color-teal-100); /* light Forest — matches General header */
+		color: var(--color-text);
 	}
 	.btn--primary:hover {
-		color: var(--color-text-inverse);
+		color: var(--color-text);
 	}
 
 	.btn--secondary {
-		background: var(--color-surface);
-		color: var(--color-teal-700);
-		border: 1px solid var(--color-teal-300);
+		background: var(--color-teal-100); /* light Forest — matches General header */
+		color: var(--color-text);
+		border: 1px solid var(--color-teal-700);
 	}
 	.btn--secondary:hover {
-		color: var(--color-teal-800);
+		color: var(--color-text);
 	}
 
 	@media (max-width: 48rem) {
