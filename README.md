@@ -3,9 +3,9 @@
 An interactive companion website for the paper
 **"Explainable Uncertainty Quantification: A Systematic Literature Review, Definition, and Future Directions"** (ACM Computing Surveys).
 
-The site makes the paper's taxonomy and its review of 53 papers browsable through two explorers:
+The site makes the paper's taxonomy and its review of 51 papers browsable through two explorers:
 
-- **Paper Explorer** — browse the 53 reviewed papers by domain, modality, uncertainty type, UQ method, explanation output type, evaluation, and more.
+- **Paper Explorer** — browse the 51 reviewed papers by domain, modality, uncertainty type, UQ method, explanation output type, evaluation, and more.
 - **Category Explorer** — explore the taxonomy dimensions (ML Tasks, XUQ Methods, XUQ Evaluation) and the paper's definition.
 
 Built with [Astro](https://astro.build) (static output, no runtime JS framework).
